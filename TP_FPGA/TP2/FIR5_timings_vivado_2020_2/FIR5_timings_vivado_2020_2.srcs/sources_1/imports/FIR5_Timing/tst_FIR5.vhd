@@ -25,7 +25,8 @@ signal x,y : STD_LOGIC_VECTOR (15 downto 0);
 --		y : out std_logic_vector(15 downto 0)
 --		);
 --end component;
-component FIR5_sans_bascule is
+component FIR5_avec_bascule is
+--component FIR5 is
 	port (   clk: in std_logic;			
 		x : in std_logic_vector(15 downto 0);
 		y : out std_logic_vector(15 downto 0)
@@ -39,7 +40,7 @@ signal Test_State : StateType; -- this creates a convenient and readable signal 
 signal error : STD_LOGIC := '0'; -- used to flag errors
 
 begin
-    UUT:FIR5_sans_bascule port map(clk,x,y);
+    UUT:FIR5_avec_bascule port map(clk,x,y);
     --UUT:FIR5 port map(clk,x,y);
 horloge: process 	-- horloge  a 25 ou 125MHz
   begin		
@@ -49,8 +50,8 @@ horloge: process 	-- horloge  a 25 ou 125MHz
   
   entree_x : process
   begin
-	x <= X"8001"; wait for 20 ns;
-	x <= X"7FFF"; wait for 20 ns;
+	x <= X"8001"; wait for 40 ns;
+	x <= X"7FFF"; wait for 40 ns;
   end process;
   
 --  self_test: process --Process auto test

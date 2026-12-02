@@ -1,0 +1,27 @@
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto ec7d2ab17a264b10bcf7ee4e7f07da05 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tst_FIR5_func_impl xil_defaultlib.tst_FIR5 -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package unisim.vcomponents
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture structure of entity xil_defaultlib.dsp_mult16_xbip_dsp48e1_wrapper_v3_0 [dsp_mult16_xbip_dsp48e1_wrapper_...]
+Compiling architecture structure of entity xil_defaultlib.dsp_mult16_dsp_macro_synth [dsp_mult16_dsp_macro_synth_defau...]
+Compiling architecture structure of entity xil_defaultlib.dsp_mult16_dsp_macro_v1_0_1_viv [dsp_mult16_dsp_macro_v1_0_1_viv_...]
+Compiling architecture structure of entity xil_defaultlib.dsp_mult16_dsp_macro_v1_0_1 [dsp_mult16_dsp_macro_v1_0_1_defa...]
+Compiling architecture structure of entity xil_defaultlib.dsp_mult16 [dsp_mult16_default]
+Compiling architecture a of entity xil_defaultlib.FIR5_avec_bascule [fir5_avec_bascule_default]
+Compiling architecture testbench of entity xil_defaultlib.tst_fir5
