@@ -1,14 +1,14 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"2.12132",
-   "Default View_TopLeft":"-239,-103",
+   "Default View_ScaleFactor":"0.80383",
+   "Default View_TopLeft":"-372,-180",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
 #  -string -flagsOSRD
-preplace port clk_125 -pg 1 -lvl 0 -x -100 -y 40 -defaultsOSRD
-preplace port BP2 -pg 1 -lvl 0 -x -100 -y 10 -defaultsOSRD
-preplace port PWM -pg 1 -lvl 3 -x 500 -y 20 -defaultsOSRD
-preplace port DIR -pg 1 -lvl 3 -x 500 -y 50 -defaultsOSRD
+preplace port LED_D1 -pg 1 -lvl 3 -x 500 -y 20 -defaultsOSRD
+preplace port LED_D2 -pg 1 -lvl 3 -x 500 -y 50 -defaultsOSRD
+preplace port BP_K2 -pg 1 -lvl 0 -x -100 -y 10 -defaultsOSRD
+preplace port CLK_50M -pg 1 -lvl 0 -x -100 -y 40 -defaultsOSRD
 preplace inst vio_0 -pg 1 -lvl 1 -x 30 -y 130 -defaultsOSRD
 preplace inst driver_moteur_0 -pg 1 -lvl 2 -x 370 -y 40 -defaultsOSRD
 preplace netloc vio_0_probe_out0 1 1 1 130 60n

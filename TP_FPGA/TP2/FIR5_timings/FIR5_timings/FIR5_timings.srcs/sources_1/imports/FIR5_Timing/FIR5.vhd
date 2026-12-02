@@ -14,14 +14,14 @@ use IEEE.STD_LOGIC_1164.ALL;
 use ieee.numeric_std.all;
 use ieee.std_logic_signed.all;
 
-entity FIR5 is port
+entity FIR5_sans_bascule is port
 	(   clk: in std_logic;				
 		x : in std_logic_vector(15 downto 0);	
 		y : out std_logic_vector(15 downto 0)
 		);
-end FIR5;
+end FIR5_sans_bascule;
 	
-architecture A of FIR5 is
+architecture A of FIR5_sans_bascule is
   component dsp_mult16 is
     port (--CLK : IN STD_LOGIC;
           A : IN STD_LOGIC_VECTOR(15 DOWNTO 0);

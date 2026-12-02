@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z010clg400-1" LaunchTime="1792733380">
-  <File Type="PA-TCL" Name="simu_pi_wrapper.tcl"/>
-  <File Type="REPORTS-TCL" Name="simu_pi_wrapper_reports.tcl"/>
-  <File Type="RDS-RDS" Name="simu_pi_wrapper.vds"/>
-  <File Type="RDS-UTIL" Name="simu_pi_wrapper_utilization_synth.rpt"/>
-  <File Type="RDS-UTIL-PB" Name="simu_pi_wrapper_utilization_synth.pb"/>
-  <File Type="RDS-DCP" Name="simu_pi_wrapper.dcp"/>
+<GenRun Id="synth_1" LaunchPart="xc7z010clg400-1" LaunchTime="1793956730">
+  <File Type="PA-TCL" Name="test_pwm_driver_wrapper.tcl"/>
+  <File Type="REPORTS-TCL" Name="test_pwm_driver_wrapper_reports.tcl"/>
+  <File Type="RDS-RDS" Name="test_pwm_driver_wrapper.vds"/>
+  <File Type="RDS-UTIL" Name="test_pwm_driver_wrapper_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="test_pwm_driver_wrapper_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="test_pwm_driver_wrapper.dcp"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/driver_moteur.vhd">
@@ -14,32 +14,27 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/pi_BF.vhd">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PSRCDIR/sources_1/new/filtre_moteur.vhd">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PSRCDIR/sources_1/bd/simu_pi/simu_pi.bd">
+    <File Path="$PSRCDIR/sources_1/bd/test_pwm_driver/test_pwm_driver.bd">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PGENDIR/sources_1/bd/simu_pi/hdl/simu_pi_wrapper.vhd">
+    <File Path="$PGENDIR/sources_1/bd/test_pwm_driver/hdl/test_pwm_driver_wrapper.vhd">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/generateur_encodeur.vhd">
+    <File Path="$PSRCDIR/sources_1/new/signal_gene.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/driver_moteur_perso.vhd">
       <FileInfo>
         <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -53,18 +48,112 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
+    <File Path="$PSRCDIR/sources_1/new/pi_BF.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/test_moteur_perso_pi/test_moteur_perso_pi.bd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/test_moteur_perso_pi/hdl/test_moteur_perso_pi_wrapper.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/pi_2.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/pid.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/control_moteur/control_moteur.bd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/control_moteur/hdl/control_moteur_wrapper.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/passe_bas.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../OneDrive/Cours/M1/Robotique/X2-PSoC/X2-PSoC/AsservRB444_PI/AsservRB444_PI/vitesseCodeur.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/encoder_anti_noise.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/filtre_moteur.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/simu_pi/simu_pi.bd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/simu_pi/hdl/simu_pi_wrapper.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/generateur_encodeur.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/imports/X1-Asservissement-numerique-sur-FPGA/transmissionDonnee.vhd">
       <FileInfo>
         <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="ImportPath" Val="$PPRDIR/../../../../OneDrive/Cours/M1/Robotique/X1-Asservissement-numerique-sur-FPGA/X1-Asservissement-numerique-sur-FPGA/transmissionDonnee.vhd"/>
         <Attr Name="ImportTime" Val="1779205267"/>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PSRCDIR/sources_1/new/signal_gene.vhd">
-      <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
@@ -127,21 +216,6 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/bd/test_pwm_driver/test_pwm_driver.bd">
-      <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PGENDIR/sources_1/bd/test_pwm_driver/hdl/test_pwm_driver_wrapper.vhd">
-      <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
     <File Path="$PSRCDIR/sources_1/bd/test_mesure_vitesse_2/test_mesure_vitesse_2.bd">
       <FileInfo>
         <Attr Name="AutoDisabled" Val="1"/>
@@ -160,7 +234,7 @@
     </File>
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
-      <Option Name="TopModule" Val="simu_pi_wrapper"/>
+      <Option Name="TopModule" Val="test_pwm_driver_wrapper"/>
     </Config>
   </FileSet>
   <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
@@ -190,11 +264,16 @@
   <BlockFileSet Type="BlockSrcs" Name="test_mesure_vitesse_transmissionDonnee_0_1"/>
   <BlockFileSet Type="BlockSrcs" Name="test_pi_clk_wiz_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="test_pi_mult_gen_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="simu_pi_pi_BF_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="test_pi_ila_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="test_mesure_vitesse_vio_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="simu_pi_vio_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="simu_pi_clk_wiz_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="simu_pi_driver_moteur_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="simu_pi_filtre_moteur_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="control_moteur_driver_moteur_perso_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="test_moteur_perso_pi_driver_moteur_perso_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="control_moteur_decodeur_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="control_moteur_vio_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="test_moteur_perso_pi_signal_gene_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="test_moteur_perso_pi_decodeur_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="test_pwm_driver_vio_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="test_pwm_driver_driver_moteur_0_0"/>
 </GenRun>

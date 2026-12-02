@@ -21,4 +21,4 @@ axs[1].set_xlabel("[f/fe]") #Ajout titre axe x
 plt.show() #Affichage
 
 #Q4, amplitude assez moche dans Bartlett
-#Avec Welch, f = 0.3fe, max = A² => A = sqrt(max) = sqrt(4.73) = 2.17V, 3std = 2 => std = 2/3 => sqrt(V) = 2/5 => V =  4/9
+#Avec Welch, f = 0.3fe, max = A²/4 => A = sqrt(max*4) = sqrt(4.73*4) = 4.35V, V = 1

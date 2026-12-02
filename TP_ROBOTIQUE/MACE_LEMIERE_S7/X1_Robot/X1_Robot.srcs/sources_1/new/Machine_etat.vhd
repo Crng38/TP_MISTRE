@@ -52,15 +52,11 @@ signal etat : integer range 0 to 8 :=0; -- Signal etat qui va permettre de savoi
 type etape_t is (TOURNER,AVANCER,ARRETER); -- Signal pour savoir si on avance, si on tourne ou si on est à l'arrêt
 signal etape : etape_t := ARRETER;
 signal GO : integer range 0 to 1 :=0; -- Signal pour démarrer la machine à état
-signal vitesse_D : integer range -6249 to 6249; -- Signal qui contiendra la vitesse d'avancement de la roue droite.
-signal vitesse_G : integer range 0 to 6249; -- Signal qui contiendra la vitesse d'avancement de la roue gauche.
+signal vitesse_D : integer := 0; -- Signal qui contiendra la vitesse d'avancement de la roue droite.
+signal vitesse_G : integer := 0; -- Signal qui contiendra la vitesse d'avancement de la roue gauche.
 signal ligne_droite : integer range 0 to 124999999*2 := 0; --Compteur pour faire avancer le robot
 signal rota : integer range 0 to 125000000 :=0; --Compteur pour faire faire une rotation au robot
 begin
-
-
-
-
     process(clk) -- Process sensible au changement sur clk, reset et btn
         begin
                 if rising_edge(clk) then     -- Si on a un front montant sur l'horloge et qu'on est en mode GO

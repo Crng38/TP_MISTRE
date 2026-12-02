@@ -1,10 +1,10 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-// Date        : Sun Oct 25 14:29:36 2026
+// Date        : Sun Oct 25 14:29:35 2026
 // Host        : PC_de_Thomas running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode funcsim
-//               c:/Users/Thomas/Desktop/TP_MISTRE/TP_ROBOTIQUE/test_sur_7010_fpga/test_sur_7010_fpga.gen/sources_1/bd/test_moteur_perso_pi/ip/test_moteur_perso_pi_clk_wiz_0_0/test_moteur_perso_pi_clk_wiz_0_0_sim_netlist.v
+// Command     : write_verilog -force -mode funcsim -rename_top test_moteur_perso_pi_clk_wiz_0_0 -prefix
+//               test_moteur_perso_pi_clk_wiz_0_0_ test_moteur_perso_pi_clk_wiz_0_0_sim_netlist.v
 // Design      : test_moteur_perso_pi_clk_wiz_0_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -27,7 +27,6 @@ module test_moteur_perso_pi_clk_wiz_0_0
         .clk_out1(clk_out1));
 endmodule
 
-(* ORIG_REF_NAME = "test_moteur_perso_pi_clk_wiz_0_0_clk_wiz" *) 
 module test_moteur_perso_pi_clk_wiz_0_0_test_moteur_perso_pi_clk_wiz_0_0_clk_wiz
    (clk_out1,
     clk_in1);

@@ -236,14 +236,18 @@ proc create_root_design { parentCell } {
   set system_ila_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:system_ila:1.1 system_ila_0 ]
   set_property -dict [ list \
    CONFIG.C_MON_TYPE {NATIVE} \
-   CONFIG.C_NUM_OF_PROBES {3} \
+   CONFIG.C_NUM_OF_PROBES {4} \
    CONFIG.C_PROBE0_TYPE {1} \
    CONFIG.C_PROBE1_TYPE {0} \
    CONFIG.C_PROBE2_TYPE {0} \
+   CONFIG.C_PROBE_WIDTH_PROPAGATION {AUTO} \
  ] $system_ila_0
 
   # Create instance: xlconstant_0, and set properties
   set xlconstant_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_0 ]
+  set_property -dict [ list \
+   CONFIG.CONST_VAL {0} \
+ ] $xlconstant_0
 
   # Create port connections
   connect_bd_net -net FIR5_Add_0_y [get_bd_ports y] [get_bd_pins FIR5_Add_0/y] [get_bd_pins system_ila_0/probe0]
@@ -254,6 +258,7 @@ proc create_root_design { parentCell } {
   connect_bd_net -net FIR5_Mult_0_M3 [get_bd_pins FIR5_Add_0/M3] [get_bd_pins FIR5_Mult_0/M3]
   connect_bd_net -net FIR5_Mult_0_M4 [get_bd_pins FIR5_Add_0/M4] [get_bd_pins FIR5_Mult_0/M4] [get_bd_pins system_ila_0/probe1]
   set_property HDL_ATTRIBUTE.DEBUG {true} [get_bd_nets FIR5_Mult_0_M4]
+  connect_bd_net -net FIR5_Mult_0_x4_out [get_bd_pins FIR5_Mult_0/x4_out] [get_bd_pins system_ila_0/probe3]
   connect_bd_net -net clk_0_1 [get_bd_ports clk] [get_bd_pins FIR5_Add_0/clk] [get_bd_pins FIR5_Mult_0/clk] [get_bd_pins clk_wiz_0/clk_in1] [get_bd_pins signals_gen_0/clk]
   connect_bd_net -net clk_wiz_0_clk_out1 [get_bd_pins clk_wiz_0/clk_out1] [get_bd_pins system_ila_0/clk]
   connect_bd_net -net signals_gen_0_wave [get_bd_pins FIR5_Mult_0/x] [get_bd_pins signals_gen_0/wave] [get_bd_pins system_ila_0/probe2]

@@ -1,30 +1,41 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x624312124885792A",
+      "boundary_crc": "0xBCF506A9AE0F4BD8",
       "device": "xc7z010clg400-1",
       "gen_directory": "../../../../test_sur_7010_fpga.gen/sources_1/bd/test_pwm_driver",
       "name": "test_pwm_driver",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2020.2"
+      "tool_version": "2020.2",
+      "validated": "true"
     },
     "design_tree": {
       "vio_0": "",
       "driver_moteur_0": ""
     },
     "ports": {
-      "clk_125": {
+      "CLK_50M": {
         "direction": "I"
       },
-      "BP2": {
+      "BP_K2": {
         "type": "rst",
-        "direction": "I"
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
       },
-      "PWM": {
+      "LED_D1": {
         "direction": "O"
       },
-      "DIR": {
+      "LED_D2": {
         "direction": "O"
       }
     },
@@ -84,27 +95,27 @@
       },
       "clk_125_0_1": {
         "ports": [
-          "clk_125",
+          "CLK_50M",
           "vio_0/clk",
           "driver_moteur_0/clk_125"
         ]
       },
       "reset_0_1": {
         "ports": [
-          "BP2",
+          "BP_K2",
           "driver_moteur_0/reset"
         ]
       },
       "driver_moteur_0_pwm": {
         "ports": [
           "driver_moteur_0/pwm",
-          "PWM"
+          "LED_D1"
         ]
       },
       "driver_moteur_0_dir": {
         "ports": [
           "driver_moteur_0/dir",
-          "DIR"
+          "LED_D2"
         ]
       }
     }

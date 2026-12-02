@@ -12,10 +12,11 @@
     "design_tree": {
       "vio_0": "",
       "ila_0": "",
-      "decodeur_0": "",
       "signal_gene_0": "",
+      "pi_0": "",
       "driver_moteur_0": "",
-      "pi_0": ""
+      "decodeur_0": "",
+      "util_vector_logic_0": ""
     },
     "ports": {
       "clk_125_0": {
@@ -106,37 +107,6 @@
           }
         }
       },
-      "decodeur_0": {
-        "vlnv": "xilinx.com:module_ref:decodeur:1.0",
-        "xci_name": "mesure_statique_dyna_decodeur_0_0",
-        "xci_path": "ip\\mesure_statique_dyna_decodeur_0_0\\mesure_statique_dyna_decodeur_0_0.xci",
-        "inst_hier_path": "decodeur_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "decodeur",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "encodeur_in_a": {
-            "direction": "I"
-          },
-          "encodeur_in_b": {
-            "direction": "I"
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "vitesse": {
-            "direction": "O",
-            "left": "15",
-            "right": "0"
-          },
-          "clk_125MHz": {
-            "direction": "I"
-          }
-        }
-      },
       "signal_gene_0": {
         "vlnv": "xilinx.com:module_ref:signal_gene:1.0",
         "xci_name": "mesure_statique_dyna_signal_gene_0_0",
@@ -164,37 +134,6 @@
           },
           "clk_out": {
             "direction": "O"
-          }
-        }
-      },
-      "driver_moteur_0": {
-        "vlnv": "xilinx.com:module_ref:driver_moteur:1.0",
-        "xci_name": "mesure_statique_dyna_driver_moteur_0_0",
-        "xci_path": "ip\\mesure_statique_dyna_driver_moteur_0_0\\mesure_statique_dyna_driver_moteur_0_0.xci",
-        "inst_hier_path": "driver_moteur_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "driver_moteur",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "clk_125": {
-            "direction": "I"
-          },
-          "pwm": {
-            "direction": "O"
-          },
-          "dir": {
-            "direction": "O"
-          },
-          "duty": {
-            "direction": "I",
-            "left": "15",
-            "right": "0"
           }
         }
       },
@@ -232,6 +171,82 @@
             "right": "0"
           }
         }
+      },
+      "driver_moteur_0": {
+        "vlnv": "xilinx.com:module_ref:driver_moteur:1.0",
+        "xci_name": "mesure_statique_dyna_driver_moteur_0_0",
+        "xci_path": "ip\\mesure_statique_dyna_driver_moteur_0_0\\mesure_statique_dyna_driver_moteur_0_0.xci",
+        "inst_hier_path": "driver_moteur_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "driver_moteur",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk_125": {
+            "direction": "I"
+          },
+          "pwm": {
+            "direction": "O"
+          },
+          "dir": {
+            "direction": "O"
+          },
+          "duty": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      },
+      "decodeur_0": {
+        "vlnv": "xilinx.com:module_ref:decodeur:1.0",
+        "xci_name": "mesure_statique_dyna_decodeur_0_0",
+        "xci_path": "ip\\mesure_statique_dyna_decodeur_0_0\\mesure_statique_dyna_decodeur_0_0.xci",
+        "inst_hier_path": "decodeur_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "decodeur",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "encodeur_in_a": {
+            "direction": "I"
+          },
+          "encodeur_in_b": {
+            "direction": "I"
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "vitesse": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "clk_125MHz": {
+            "direction": "I"
+          }
+        }
+      },
+      "util_vector_logic_0": {
+        "vlnv": "xilinx.com:ip:util_vector_logic:2.0",
+        "xci_name": "mesure_statique_dyna_util_vector_logic_0_0",
+        "xci_path": "ip\\mesure_statique_dyna_util_vector_logic_0_0\\mesure_statique_dyna_util_vector_logic_0_0.xci",
+        "inst_hier_path": "util_vector_logic_0",
+        "parameters": {
+          "C_OPERATION": {
+            "value": "not"
+          },
+          "C_SIZE": {
+            "value": "1"
+          }
+        }
       }
     },
     "nets": {
@@ -240,19 +255,19 @@
           "clk_125_0",
           "vio_0/clk",
           "ila_0/clk",
-          "decodeur_0/clk_125MHz",
           "signal_gene_0/clk",
+          "pi_0/clk_125",
           "driver_moteur_0/clk_125",
-          "pi_0/clk_125"
+          "decodeur_0/clk_125MHz"
         ]
       },
       "reset_0_1": {
         "ports": [
           "reset_0",
-          "decodeur_0/reset",
           "signal_gene_0/rst",
+          "pi_0/reset",
           "driver_moteur_0/reset",
-          "pi_0/reset"
+          "decodeur_0/reset"
         ]
       },
       "encodeur_in_a_0_1": {
@@ -271,12 +286,6 @@
         "ports": [
           "driver_moteur_0/pwm",
           "pwm_0"
-        ]
-      },
-      "driver_moteur_0_dir": {
-        "ports": [
-          "driver_moteur_0/dir",
-          "dir_0"
         ]
       },
       "vio_0_probe_out0": {
@@ -305,6 +314,18 @@
         "ports": [
           "signal_gene_0/clk_out",
           "ila_0/probe3"
+        ]
+      },
+      "driver_moteur_0_dir": {
+        "ports": [
+          "driver_moteur_0/dir",
+          "util_vector_logic_0/Op1"
+        ]
+      },
+      "util_vector_logic_0_Res": {
+        "ports": [
+          "util_vector_logic_0/Res",
+          "dir_0"
         ]
       }
     }

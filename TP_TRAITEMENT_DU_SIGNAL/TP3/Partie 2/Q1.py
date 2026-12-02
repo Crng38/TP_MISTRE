@@ -14,6 +14,10 @@ plt.ylabel(r'Fx2[\nu]') #Ajout titre y
 plt.title("Tracé DFT de x2") #Ajout titre
 plt.show() #Affichage
 
+print("Nb point de base x2: {}".format(len(x2)))
+print("Max de la FFT: {}".format(np.max(abs(Fx2))))
+print("Estimation de l'amplitude: {} ".format(np.max(abs(Fx2))*2/(len(x2))))
+
 #Q2
 #Signal à nb de pts fini => Equivalent a produit entre signal infinie & fenêtre
 #TF => Produit de convolution entre les TF

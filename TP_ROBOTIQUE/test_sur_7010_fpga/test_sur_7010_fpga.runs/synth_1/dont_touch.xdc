@@ -3,25 +3,13 @@
 
 # XDC: new/contrainte_7010.xdc
 
-# Block Designs: bd/simu_pi/simu_pi.bd
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==simu_pi || ORIG_REF_NAME==simu_pi} -quiet] -quiet
+# Block Designs: bd/test_pwm_driver/test_pwm_driver.bd
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pwm_driver || ORIG_REF_NAME==test_pwm_driver} -quiet] -quiet
 
-# IP: bd/simu_pi/ip/simu_pi_clk_wiz_0_0/simu_pi_clk_wiz_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==simu_pi_clk_wiz_0_0 || ORIG_REF_NAME==simu_pi_clk_wiz_0_0} -quiet] -quiet
+# IP: bd/test_pwm_driver/ip/test_pwm_driver_vio_0_0/test_pwm_driver_vio_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pwm_driver_vio_0_0 || ORIG_REF_NAME==test_pwm_driver_vio_0_0} -quiet] -quiet
 
-# IP: bd/simu_pi/ip/simu_pi_vio_0_0/simu_pi_vio_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==simu_pi_vio_0_0 || ORIG_REF_NAME==simu_pi_vio_0_0} -quiet] -quiet
+# IP: bd/test_pwm_driver/ip/test_pwm_driver_driver_moteur_0_0/test_pwm_driver_driver_moteur_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pwm_driver_driver_moteur_0_0 || ORIG_REF_NAME==test_pwm_driver_driver_moteur_0_0} -quiet] -quiet
 
-# IP: bd/simu_pi/ip/simu_pi_driver_moteur_0_0/simu_pi_driver_moteur_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==simu_pi_driver_moteur_0_0 || ORIG_REF_NAME==simu_pi_driver_moteur_0_0} -quiet] -quiet
-
-# IP: bd/simu_pi/ip/simu_pi_util_vector_logic_0_0/simu_pi_util_vector_logic_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==simu_pi_util_vector_logic_0_0 || ORIG_REF_NAME==simu_pi_util_vector_logic_0_0} -quiet] -quiet
-
-# IP: bd/simu_pi/ip/simu_pi_pi_BF_0_0/simu_pi_pi_BF_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==simu_pi_pi_BF_0_0 || ORIG_REF_NAME==simu_pi_pi_BF_0_0} -quiet] -quiet
-
-# IP: bd/simu_pi/ip/simu_pi_filtre_moteur_0_0/simu_pi_filtre_moteur_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==simu_pi_filtre_moteur_0_0 || ORIG_REF_NAME==simu_pi_filtre_moteur_0_0} -quiet] -quiet
-
-# XDC: c:/Users/Thomas/Desktop/TP_MISTRE/TP_ROBOTIQUE/test_sur_7010_fpga/test_sur_7010_fpga.gen/sources_1/bd/simu_pi/simu_pi_ooc.xdc
+# XDC: c:/Users/Thomas/Desktop/TP_MISTRE/TP_ROBOTIQUE/test_sur_7010_fpga/test_sur_7010_fpga.gen/sources_1/bd/test_pwm_driver/test_pwm_driver_ooc.xdc

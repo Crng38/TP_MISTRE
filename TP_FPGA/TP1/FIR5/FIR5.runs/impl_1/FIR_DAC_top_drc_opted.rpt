@@ -1,8 +1,8 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date         : Fri Jul 17 03:54:38 2026
-| Host         : DESKTOP-9P149NQ running 64-bit major release  (build 9200)
+| Date         : Tue Nov 24 09:09:53 2026
+| Host         : PC_de_Thomas running 64-bit major release  (build 9200)
 | Command      : report_drc -file FIR_DAC_top_drc_opted.rpt -pb FIR_DAC_top_drc_opted.pb -rpx FIR_DAC_top_drc_opted.rpx
 | Design       : FIR_DAC_top
 | Device       : xc7z020clg400-1

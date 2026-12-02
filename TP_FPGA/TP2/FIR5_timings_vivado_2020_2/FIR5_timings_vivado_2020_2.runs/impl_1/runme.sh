@@ -42,6 +42,6 @@ EAStep()
 
 # pre-commands:
 /bin/touch .init_design.begin.rst
-EAStep vivado -log FIR5.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source FIR5.tcl -notrace
+EAStep vivado -log FIR5_sans_bascule.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source FIR5_sans_bascule.tcl -notrace
 
 

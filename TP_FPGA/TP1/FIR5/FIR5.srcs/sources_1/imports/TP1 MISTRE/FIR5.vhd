@@ -114,7 +114,7 @@ begin --Début de comportement
         X2 <= X1; --X2 prend la valeur de X1
         X1 <= x; --X1 prend la valeur de x
         y <= STD_LOGIC_VECTOR(sum_shifted(15 DOWNTO 0)); --Shift right SUM pour division par 2^15, puis récupération des bits de poids faibles
-        --y <= sum(31 DOWNTO 16); --Division de sum par 2^15, soit une récupération des bits de poids fort pour ne pas avoir le shift
+        --y <= sum(30 DOWNTO 15); --Division de sum par 2^15, soit une récupération des bits de poids fort pour ne pas avoir le shift
     end if; --Fin de if
    end process; --FIn de process
 end Behavioral; --Fin de comportement

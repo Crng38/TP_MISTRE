@@ -16,7 +16,8 @@ use ieee.std_logic_signed.all;
 entity FIR5_Mult is port
 	(   clk: in std_logic;				
 		x : in std_logic_vector(15 downto 0);	
-		M0,M1,M2,M3,M4 : out std_logic_vector(31 downto 0)
+		M0,M1,M2,M3,M4 : out std_logic_vector(31 downto 0);
+		x4_out: out std_logic_vector(15 downto 0) --Pour sortie x4 vers ILA
 		);
 end FIR5_Mult;
 	
@@ -46,7 +47,7 @@ begin
 			x1 <= x ; x2 <= x1 ; x3 <= x2 ; x4 <= x3;
 		end if;
 	end process;
-	
+	x4_out <= x4; --On reporte le signal sur la sortie
 -- multipliers instanciation	
 	Mult0 : dsp_mult16 PORT MAP (
 	       -- CLK => CLOCK_48k,

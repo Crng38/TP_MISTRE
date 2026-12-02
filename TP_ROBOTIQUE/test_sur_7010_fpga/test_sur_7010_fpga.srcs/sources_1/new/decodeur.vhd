@@ -68,13 +68,14 @@ begin
                 end if;
                 encodeur_a_int_old <= encodeur_a_int; --Sauvegarde état d'avant
                 encodeur_a_int <= encodeur_in_a; --A chaque front de clk, on recopie la valeur de encodeur_in_a
-                if(encodeur_a_int_old = '0' and encodeur_a_int = '1') then --Si valeur recopié de A à 1, et valeur précédente à 0, donc que front à eu lie
+                if(encodeur_a_int_old = '0' and encodeur_a_int = '1') then --Si valeur recopié de A à 1, et valeur précédente à 0, donc que front à eu lieu
                     compteur_buffer <= compteur_period; --Sauvegarde valeur compteur lors du front
                     if(encodeur_in_b = '0') then --Si voie à l'état bas
                         signe <= 1; --Signe positif, vitesse positive
                     else --Sinon
                         signe <= -1; --Signe négatif
                     end if;
+                    --reset_compteur <= '1'; --Indication qu'il faut RAZ le compteur 
                     compteur_period <= 0; --RAZ compteur
                     overflow <= '0'; --RAZ flag pour indiquer que le compteur à overflow, s'il avait overflow
                 end if;

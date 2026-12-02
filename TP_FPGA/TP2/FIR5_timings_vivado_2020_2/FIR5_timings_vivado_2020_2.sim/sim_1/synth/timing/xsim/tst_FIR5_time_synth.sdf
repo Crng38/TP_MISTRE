@@ -1,7 +1,7 @@
 (DELAYFILE 
 (SDFVERSION "3.0" )
-(DESIGN "FIR5")
-(DATE "Thu Jul 30 07:04:29 2026")
+(DESIGN "FIR5_sans_bascule")
+(DATE "Wed Nov 25 09:58:17 2026")
 (VENDOR "XILINX")
 (PROGRAM "Vivado")
 (VERSION "2020.2")
@@ -4367,7 +4367,7 @@
     )
 )
 (CELL 
-    (CELLTYPE "FIR5")
+    (CELLTYPE "FIR5_sans_bascule")
     (INSTANCE )
     (DELAY
       (ABSOLUTE

@@ -1,13 +1,14 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x60D5C53228D29FC9",
+      "boundary_crc": "0x9FF29ADA55AB5C74",
       "device": "xc7z020clg400-1",
       "gen_directory": "../../../../X1_Robot.gen/sources_1/bd/design_1",
       "name": "design_1",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2020.2"
+      "tool_version": "2020.2",
+      "validated": "true"
     },
     "design_tree": {
       "module_RS232_0": "",
@@ -15,14 +16,14 @@
       "RAZ": "",
       "vio_0": "",
       "ila_0": "",
-      "ila_1": "",
       "DecodBin_ASCII_0": "",
       "Diviseur_0": "",
       "driver_moteur_D": "",
       "driver_moteur_G": "",
       "Diviseur_1": "",
       "decodeur_0": "",
-      "decodeur_1": ""
+      "decodeur_1": "",
+      "util_vector_logic_0": ""
     },
     "ports": {
       "clk_125Mhz": {
@@ -30,7 +31,17 @@
       },
       "reset": {
         "type": "rst",
-        "direction": "I"
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
       },
       "DIR_G": {
         "direction": "O",
@@ -41,7 +52,19 @@
         "direction": "O"
       },
       "DIR_D": {
-        "direction": "O"
+        "direction": "O",
+        "left": "0",
+        "right": "0",
+        "parameters": {
+          "PortType": {
+            "value": "undef",
+            "value_src": "ip_prop"
+          },
+          "PortType.PROP_SRC": {
+            "value": "false",
+            "value_src": "ip_prop"
+          }
+        }
       },
       "PWM_D": {
         "direction": "O"
@@ -59,7 +82,17 @@
         "direction": "I"
       },
       "btn_start": {
-        "direction": "I"
+        "direction": "I",
+        "parameters": {
+          "PortType": {
+            "value": "undef",
+            "value_src": "ip_prop"
+          },
+          "PortType.PROP_SRC": {
+            "value": "false",
+            "value_src": "ip_prop"
+          }
+        }
       },
       "A_droit": {
         "direction": "I"
@@ -204,47 +237,6 @@
           }
         }
       },
-      "ila_1": {
-        "vlnv": "xilinx.com:ip:ila:6.2",
-        "xci_name": "design_1_ila_0_1",
-        "xci_path": "ip\\design_1_ila_0_1\\design_1_ila_0_1.xci",
-        "inst_hier_path": "ila_1",
-        "parameters": {
-          "ALL_PROBE_SAME_MU_CNT": {
-            "value": "2"
-          },
-          "C_ADV_TRIGGER": {
-            "value": "true"
-          },
-          "C_DATA_DEPTH": {
-            "value": "8192"
-          },
-          "C_ENABLE_ILA_AXI_MON": {
-            "value": "false"
-          },
-          "C_EN_STRG_QUAL": {
-            "value": "1"
-          },
-          "C_MONITOR_TYPE": {
-            "value": "Native"
-          },
-          "C_NUM_OF_PROBES": {
-            "value": "3"
-          },
-          "C_PROBE0_MU_CNT": {
-            "value": "2"
-          },
-          "C_PROBE0_WIDTH": {
-            "value": "16"
-          },
-          "C_PROBE1_MU_CNT": {
-            "value": "2"
-          },
-          "C_PROBE1_WIDTH": {
-            "value": "16"
-          }
-        }
-      },
       "DecodBin_ASCII_0": {
         "vlnv": "xilinx.com:module_ref:DecodBin_ASCII:1.0",
         "xci_name": "design_1_DecodBin_ASCII_0_0",
@@ -315,7 +307,17 @@
             "direction": "O"
           },
           "dir": {
-            "direction": "O"
+            "direction": "O",
+            "parameters": {
+              "PortType": {
+                "value": "undef",
+                "value_src": "ip_prop"
+              },
+              "PortType.PROP_SRC": {
+                "value": "false",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "duty": {
             "direction": "I",
@@ -444,6 +446,20 @@
             "direction": "I"
           }
         }
+      },
+      "util_vector_logic_0": {
+        "vlnv": "xilinx.com:ip:util_vector_logic:2.0",
+        "xci_name": "design_1_util_vector_logic_0_0",
+        "xci_path": "ip\\design_1_util_vector_logic_0_0_1\\design_1_util_vector_logic_0_0.xci",
+        "inst_hier_path": "util_vector_logic_0",
+        "parameters": {
+          "C_OPERATION": {
+            "value": "not"
+          },
+          "C_SIZE": {
+            "value": "1"
+          }
+        }
       }
     },
     "nets": {
@@ -504,12 +520,6 @@
           "PWM_D"
         ]
       },
-      "driver_moteur_D_dir": {
-        "ports": [
-          "driver_moteur_D/dir",
-          "DIR_D"
-        ]
-      },
       "driver_moteur_G_pwm": {
         "ports": [
           "driver_moteur_G/pwm",
@@ -546,7 +556,6 @@
       "vio_0_probe_out0": {
         "ports": [
           "vio_0/probe_out0",
-          "ila_1/probe0",
           "driver_moteur_D/duty"
         ]
       },
@@ -557,7 +566,6 @@
           "module_RS232_0/CLOCK",
           "vio_0/clk",
           "ila_0/clk",
-          "ila_1/clk",
           "Diviseur_0/clk",
           "driver_moteur_D/clk_125",
           "driver_moteur_G/clk_125",
@@ -575,8 +583,7 @@
       "Diviseur_1_clk_us": {
         "ports": [
           "Diviseur_1/clk_us",
-          "ila_0/probe2",
-          "ila_1/probe2"
+          "ila_0/probe2"
         ]
       },
       "encodeur_in_a_0_1": {
@@ -594,14 +601,25 @@
       "decodeur_1_vitesse": {
         "ports": [
           "decodeur_1/vitesse",
-          "vio_0/probe_in1",
-          "ila_1/probe1"
+          "vio_0/probe_in1"
         ]
       },
       "driver_moteur_G_dir": {
         "ports": [
           "driver_moteur_G/dir",
           "DIR_G"
+        ]
+      },
+      "util_vector_logic_0_Res": {
+        "ports": [
+          "util_vector_logic_0/Res",
+          "DIR_D"
+        ]
+      },
+      "driver_moteur_D_dir": {
+        "ports": [
+          "driver_moteur_D/dir",
+          "util_vector_logic_0/Op1"
         ]
       }
     }

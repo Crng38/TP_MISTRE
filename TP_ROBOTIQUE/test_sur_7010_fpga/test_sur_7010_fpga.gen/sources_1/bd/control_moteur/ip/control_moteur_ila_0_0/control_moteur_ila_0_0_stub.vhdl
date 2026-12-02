@@ -1,10 +1,10 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
--- Date        : Sun Oct 25 13:04:50 2026
+-- Date        : Sun Oct 25 13:04:46 2026
 -- Host        : PC_de_Thomas running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub
---               c:/Users/Thomas/Desktop/TP_MISTRE/TP_ROBOTIQUE/test_sur_7010_fpga/test_sur_7010_fpga.gen/sources_1/bd/control_moteur/ip/control_moteur_ila_0_0/control_moteur_ila_0_0_stub.vhdl
+-- Command     : write_vhdl -force -mode synth_stub -rename_top control_moteur_ila_0_0 -prefix
+--               control_moteur_ila_0_0_ control_moteur_ila_0_0_stub.vhdl
 -- Design      : control_moteur_ila_0_0
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z010clg400-1

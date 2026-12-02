@@ -13,7 +13,8 @@ entity bd_36cd_wrapper is
     clk : in STD_LOGIC;
     probe0 : in STD_LOGIC_VECTOR ( 15 downto 0 );
     probe1 : in STD_LOGIC_VECTOR ( 31 downto 0 );
-    probe2 : in STD_LOGIC_VECTOR ( 15 downto 0 )
+    probe2 : in STD_LOGIC_VECTOR ( 15 downto 0 );
+    probe3 : in STD_LOGIC_VECTOR ( 15 downto 0 )
   );
 end bd_36cd_wrapper;
 
@@ -23,7 +24,8 @@ architecture STRUCTURE of bd_36cd_wrapper is
     clk : in STD_LOGIC;
     probe0 : in STD_LOGIC_VECTOR ( 15 downto 0 );
     probe1 : in STD_LOGIC_VECTOR ( 31 downto 0 );
-    probe2 : in STD_LOGIC_VECTOR ( 15 downto 0 )
+    probe2 : in STD_LOGIC_VECTOR ( 15 downto 0 );
+    probe3 : in STD_LOGIC_VECTOR ( 15 downto 0 )
   );
   end component bd_36cd;
 begin
@@ -32,6 +34,7 @@ bd_36cd_i: component bd_36cd
       clk => clk,
       probe0(15 downto 0) => probe0(15 downto 0),
       probe1(31 downto 0) => probe1(31 downto 0),
-      probe2(15 downto 0) => probe2(15 downto 0)
+      probe2(15 downto 0) => probe2(15 downto 0),
+      probe3(15 downto 0) => probe3(15 downto 0)
     );
 end STRUCTURE;

@@ -14,8 +14,8 @@ plt.show()
 """
 
 # Partie Q2 #
-print("Valeur moyenne puissance ECG = {}V".format(np.mean(ECG**2))) #Affichage valeur moyenne puissance ECG
-print("Valeur puissance moyenne ECG avec variance = {}V".format(ECG.var())) #Affichage valeur puissance moyenne ECG avec variance
+print("Valeur puissance ECG = {}".format(np.mean(ECG**2))) #Affichage valeur moyenne puissance ECG
+print("Valeur puissance ECG avec variance = {}".format(ECG.var())) #Affichage valeur puissance moyenne ECG avec variance
 
 #Première: moyenne de toutes les valeurs ECG au carré
 #Deuxième, moyenne de toutes les valeurs ECG auxquels on retire la moyenne, puis que l'on élève au carré

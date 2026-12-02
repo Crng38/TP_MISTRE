@@ -48,7 +48,7 @@
     <Option Name="IPUserFilesDir" Val="$PIPUSERFILESDIR"/>
     <Option Name="IPStaticSourceDir" Val="$PIPUSERFILESDIR/ipstatic"/>
     <Option Name="EnableBDX" Val="FALSE"/>
-    <Option Name="WTXSimLaunchSim" Val="210"/>
+    <Option Name="WTXSimLaunchSim" Val="258"/>
     <Option Name="WTModelSimLaunchSim" Val="0"/>
     <Option Name="WTQuestaLaunchSim" Val="0"/>
     <Option Name="WTIesLaunchSim" Val="0"/>
@@ -84,47 +84,33 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/new/pi_BF.vhd">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/filtre_moteur.vhd">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/bd/simu_pi/simu_pi.bd">
+      <File Path="$PSRCDIR/sources_1/bd/test_pwm_driver/test_pwm_driver.bd">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
-        <CompFileExtendedInfo CompFileName="simu_pi.bd" FileRelPathName="ip/simu_pi_vio_0_0/simu_pi_vio_0_0.xci">
-          <Proxy FileSetName="simu_pi_vio_0_0"/>
+        <CompFileExtendedInfo CompFileName="test_pwm_driver.bd" FileRelPathName="ip/test_pwm_driver_vio_0_0/test_pwm_driver_vio_0_0.xci">
+          <Proxy FileSetName="test_pwm_driver_vio_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="simu_pi.bd" FileRelPathName="ip/simu_pi_filtre_moteur_0_0/simu_pi_filtre_moteur_0_0.xci">
-          <Proxy FileSetName="simu_pi_filtre_moteur_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="simu_pi.bd" FileRelPathName="ip/simu_pi_pi_BF_0_0/simu_pi_pi_BF_0_0.xci">
-          <Proxy FileSetName="simu_pi_pi_BF_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="simu_pi.bd" FileRelPathName="ip/simu_pi_clk_wiz_0_0/simu_pi_clk_wiz_0_0.xci">
-          <Proxy FileSetName="simu_pi_clk_wiz_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="simu_pi.bd" FileRelPathName="ip/simu_pi_driver_moteur_0_0/simu_pi_driver_moteur_0_0.xci">
-          <Proxy FileSetName="simu_pi_driver_moteur_0_0"/>
+        <CompFileExtendedInfo CompFileName="test_pwm_driver.bd" FileRelPathName="ip/test_pwm_driver_driver_moteur_0_0/test_pwm_driver_driver_moteur_0_0.xci">
+          <Proxy FileSetName="test_pwm_driver_driver_moteur_0_0"/>
         </CompFileExtendedInfo>
       </File>
-      <File Path="$PGENDIR/sources_1/bd/simu_pi/hdl/simu_pi_wrapper.vhd">
+      <File Path="$PGENDIR/sources_1/bd/test_pwm_driver/hdl/test_pwm_driver_wrapper.vhd">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/new/generateur_encodeur.vhd">
+      <File Path="$PSRCDIR/sources_1/new/signal_gene.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/driver_moteur_perso.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -138,18 +124,130 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sources_1/new/pi_BF.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/bd/test_moteur_perso_pi/test_moteur_perso_pi.bd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+        <CompFileExtendedInfo CompFileName="test_moteur_perso_pi.bd" FileRelPathName="ip/test_moteur_perso_pi_driver_moteur_perso_0_0/test_moteur_perso_pi_driver_moteur_perso_0_0.xci">
+          <Proxy FileSetName="test_moteur_perso_pi_driver_moteur_perso_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="test_moteur_perso_pi.bd" FileRelPathName="ip/test_moteur_perso_pi_signal_gene_0_0/test_moteur_perso_pi_signal_gene_0_0.xci">
+          <Proxy FileSetName="test_moteur_perso_pi_signal_gene_0_0"/>
+        </CompFileExtendedInfo>
+      </File>
+      <File Path="$PGENDIR/sources_1/bd/test_moteur_perso_pi/hdl/test_moteur_perso_pi_wrapper.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/pi_2.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/pid.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/bd/control_moteur/control_moteur.bd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+        <CompFileExtendedInfo CompFileName="control_moteur.bd" FileRelPathName="ip/control_moteur_driver_moteur_perso_0_0/control_moteur_driver_moteur_perso_0_0.xci">
+          <Proxy FileSetName="control_moteur_driver_moteur_perso_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="control_moteur.bd" FileRelPathName="ip/control_moteur_vio_0_0/control_moteur_vio_0_0.xci">
+          <Proxy FileSetName="control_moteur_vio_0_0"/>
+        </CompFileExtendedInfo>
+      </File>
+      <File Path="$PGENDIR/sources_1/bd/control_moteur/hdl/control_moteur_wrapper.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/passe_bas.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../OneDrive/Cours/M1/Robotique/X2-PSoC/X2-PSoC/AsservRB444_PI/AsservRB444_PI/vitesseCodeur.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/encoder_anti_noise.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/filtre_moteur.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/bd/simu_pi/simu_pi.bd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+        <CompFileExtendedInfo CompFileName="simu_pi.bd" FileRelPathName="ip/simu_pi_vio_0_0/simu_pi_vio_0_0.xci">
+          <Proxy FileSetName="simu_pi_vio_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="simu_pi.bd" FileRelPathName="ip/simu_pi_clk_wiz_0_0/simu_pi_clk_wiz_0_0.xci">
+          <Proxy FileSetName="simu_pi_clk_wiz_0_0"/>
+        </CompFileExtendedInfo>
+      </File>
+      <File Path="$PGENDIR/sources_1/bd/simu_pi/hdl/simu_pi_wrapper.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/generateur_encodeur.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/imports/X1-Asservissement-numerique-sur-FPGA/transmissionDonnee.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../OneDrive/Cours/M1/Robotique/X1-Asservissement-numerique-sur-FPGA/X1-Asservissement-numerique-sur-FPGA/transmissionDonnee.vhd"/>
           <Attr Name="ImportTime" Val="1779205267"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/signal_gene.vhd">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
@@ -175,8 +273,8 @@
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
-        <CompFileExtendedInfo CompFileName="test_mesure_vitesse.bd" FileRelPathName="ip/test_mesure_vitesse_transmissionDonnee_0_1/test_mesure_vitesse_transmissionDonnee_0_1.xci">
-          <Proxy FileSetName="test_mesure_vitesse_transmissionDonnee_0_1"/>
+        <CompFileExtendedInfo CompFileName="test_mesure_vitesse.bd" FileRelPathName="ip/test_mesure_vitesse_vio_0_0/test_mesure_vitesse_vio_0_0.xci">
+          <Proxy FileSetName="test_mesure_vitesse_vio_0_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="test_mesure_vitesse.bd" FileRelPathName="ip/test_mesure_vitesse_clk_wiz_1/test_mesure_vitesse_clk_wiz_1.xci">
           <Proxy FileSetName="test_mesure_vitesse_clk_wiz_1"/>
@@ -184,8 +282,8 @@
         <CompFileExtendedInfo CompFileName="test_mesure_vitesse.bd" FileRelPathName="ip/test_mesure_vitesse_module_RS232_0_0/test_mesure_vitesse_module_RS232_0_0.xci">
           <Proxy FileSetName="test_mesure_vitesse_module_RS232_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="test_mesure_vitesse.bd" FileRelPathName="ip/test_mesure_vitesse_vio_0_0/test_mesure_vitesse_vio_0_0.xci">
-          <Proxy FileSetName="test_mesure_vitesse_vio_0_0"/>
+        <CompFileExtendedInfo CompFileName="test_mesure_vitesse.bd" FileRelPathName="ip/test_mesure_vitesse_transmissionDonnee_0_1/test_mesure_vitesse_transmissionDonnee_0_1.xci">
+          <Proxy FileSetName="test_mesure_vitesse_transmissionDonnee_0_1"/>
         </CompFileExtendedInfo>
       </File>
       <File Path="$PGENDIR/sources_1/bd/test_mesure_vitesse/hdl/test_mesure_vitesse_wrapper.vhd">
@@ -233,21 +331,6 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/bd/test_pwm_driver/test_pwm_driver.bd">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PGENDIR/sources_1/bd/test_pwm_driver/hdl/test_pwm_driver_wrapper.vhd">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PSRCDIR/sources_1/bd/test_mesure_vitesse_2/test_mesure_vitesse_2.bd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
@@ -264,25 +347,9 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/bd/control_moteur/control_moteur.bd">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/bd/test_moteur_perso_pi/test_moteur_perso_pi.bd">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
-        <Option Name="TopModule" Val="simu_pi_wrapper"/>
+        <Option Name="TopModule" Val="test_pwm_driver_wrapper"/>
       </Config>
     </FileSet>
     <FileSet Name="constrs_1" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
@@ -299,13 +366,13 @@
     </FileSet>
     <FileSet Name="sim_1" Type="SimulationSrcs" RelSrcDir="$PSRCDIR/sim_1" RelGenDir="$PGENDIR/sim_1">
       <Filter Type="Srcs"/>
-      <File Path="$PSRCDIR/sim_1/new/sim_pi.vhd">
+      <File Path="$PSRCDIR/sim_1/new/sim_decodeur.vhd">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sim_1/new/sim_decodeur.vhd">
+      <File Path="$PSRCDIR/sim_1/new/sim_pi.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -324,9 +391,14 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PPRDIR/sim_pi_behav.wcfg">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
-        <Option Name="TopModule" Val="sim_pi"/>
+        <Option Name="TopModule" Val="sim_decodeur"/>
         <Option Name="TopLib" Val="xil_defaultlib"/>
         <Option Name="TransportPathDelay" Val="0"/>
         <Option Name="TransportIntDelay" Val="0"/>
@@ -337,6 +409,7 @@
         <Option Name="PamPseudoTop" Val="pseudo_tb"/>
         <Option Name="SrcSet" Val="sources_1"/>
         <Option Name="XSimWcfgFile" Val="$PPRDIR/sim_decodeur_behav.wcfg"/>
+        <Option Name="XSimWcfgFile" Val="$PPRDIR/sim_pi_behav.wcfg"/>
         <Option Name="NLNetlistMode" Val="funcsim"/>
       </Config>
     </FileSet>
@@ -400,21 +473,39 @@
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="simu_pi_driver_moteur_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/simu_pi_driver_moteur_0_0" RelGenDir="$PGENDIR/simu_pi_driver_moteur_0_0">
+    <FileSet Name="control_moteur_driver_moteur_perso_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/control_moteur_driver_moteur_perso_0_0" RelGenDir="$PGENDIR/control_moteur_driver_moteur_perso_0_0">
       <Config>
-        <Option Name="TopModule" Val="simu_pi_driver_moteur_0_0"/>
+        <Option Name="TopModule" Val="control_moteur_driver_moteur_perso_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="simu_pi_pi_BF_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/simu_pi_pi_BF_0_0" RelGenDir="$PGENDIR/simu_pi_pi_BF_0_0">
+    <FileSet Name="test_moteur_perso_pi_driver_moteur_perso_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/test_moteur_perso_pi_driver_moteur_perso_0_0" RelGenDir="$PGENDIR/test_moteur_perso_pi_driver_moteur_perso_0_0">
       <Config>
-        <Option Name="TopModule" Val="simu_pi_pi_BF_0_0"/>
+        <Option Name="TopModule" Val="test_moteur_perso_pi_driver_moteur_perso_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="simu_pi_filtre_moteur_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/simu_pi_filtre_moteur_0_0" RelGenDir="$PGENDIR/simu_pi_filtre_moteur_0_0">
+    <FileSet Name="control_moteur_vio_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/control_moteur_vio_0_0" RelGenDir="$PGENDIR/control_moteur_vio_0_0">
       <Config>
-        <Option Name="TopModule" Val="simu_pi_filtre_moteur_0_0"/>
+        <Option Name="TopModule" Val="control_moteur_vio_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="test_moteur_perso_pi_signal_gene_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/test_moteur_perso_pi_signal_gene_0_0" RelGenDir="$PGENDIR/test_moteur_perso_pi_signal_gene_0_0">
+      <Config>
+        <Option Name="TopModule" Val="test_moteur_perso_pi_signal_gene_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="test_pwm_driver_vio_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/test_pwm_driver_vio_0_0" RelGenDir="$PGENDIR/test_pwm_driver_vio_0_0">
+      <Config>
+        <Option Name="TopModule" Val="test_pwm_driver_vio_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="test_pwm_driver_driver_moteur_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/test_pwm_driver_driver_moteur_0_0" RelGenDir="$PGENDIR/test_pwm_driver_driver_moteur_0_0">
+      <Config>
+        <Option Name="TopModule" Val="test_pwm_driver_driver_moteur_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -538,7 +629,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="simu_pi_driver_moteur_0_0_synth_1" Type="Ft3:Synth" SrcSet="simu_pi_driver_moteur_0_0" Part="xc7z010clg400-1" ConstrsSet="simu_pi_driver_moteur_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/simu_pi_driver_moteur_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/simu_pi_driver_moteur_0_0_synth_1">
+    <Run Id="control_moteur_driver_moteur_perso_0_0_synth_1" Type="Ft3:Synth" SrcSet="control_moteur_driver_moteur_perso_0_0" Part="xc7z010clg400-1" ConstrsSet="control_moteur_driver_moteur_perso_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/control_moteur_driver_moteur_perso_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/control_moteur_driver_moteur_perso_0_0_synth_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
         <Step Id="synth_design"/>
@@ -548,7 +639,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="simu_pi_pi_BF_0_0_synth_1" Type="Ft3:Synth" SrcSet="simu_pi_pi_BF_0_0" Part="xc7z010clg400-1" ConstrsSet="simu_pi_pi_BF_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/simu_pi_pi_BF_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/simu_pi_pi_BF_0_0_synth_1">
+    <Run Id="test_moteur_perso_pi_driver_moteur_perso_0_0_synth_1" Type="Ft3:Synth" SrcSet="test_moteur_perso_pi_driver_moteur_perso_0_0" Part="xc7z010clg400-1" ConstrsSet="test_moteur_perso_pi_driver_moteur_perso_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/test_moteur_perso_pi_driver_moteur_perso_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_moteur_perso_pi_driver_moteur_perso_0_0_synth_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
         <Step Id="synth_design"/>
@@ -558,7 +649,37 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="simu_pi_filtre_moteur_0_0_synth_1" Type="Ft3:Synth" SrcSet="simu_pi_filtre_moteur_0_0" Part="xc7z010clg400-1" ConstrsSet="simu_pi_filtre_moteur_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/simu_pi_filtre_moteur_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/simu_pi_filtre_moteur_0_0_synth_1">
+    <Run Id="control_moteur_vio_0_0_synth_1" Type="Ft3:Synth" SrcSet="control_moteur_vio_0_0" Part="xc7z010clg400-1" ConstrsSet="control_moteur_vio_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/control_moteur_vio_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/control_moteur_vio_0_0_synth_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="test_moteur_perso_pi_signal_gene_0_0_synth_1" Type="Ft3:Synth" SrcSet="test_moteur_perso_pi_signal_gene_0_0" Part="xc7z010clg400-1" ConstrsSet="test_moteur_perso_pi_signal_gene_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/test_moteur_perso_pi_signal_gene_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_moteur_perso_pi_signal_gene_0_0_synth_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="test_pwm_driver_vio_0_0_synth_1" Type="Ft3:Synth" SrcSet="test_pwm_driver_vio_0_0" Part="xc7z010clg400-1" ConstrsSet="test_pwm_driver_vio_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/test_pwm_driver_vio_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_pwm_driver_vio_0_0_synth_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="test_pwm_driver_driver_moteur_0_0_synth_1" Type="Ft3:Synth" SrcSet="test_pwm_driver_driver_moteur_0_0" Part="xc7z010clg400-1" ConstrsSet="test_pwm_driver_driver_moteur_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/test_pwm_driver_driver_moteur_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_pwm_driver_driver_moteur_0_0_synth_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
         <Step Id="synth_design"/>
@@ -739,7 +860,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="simu_pi_driver_moteur_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="simu_pi_driver_moteur_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="simu_pi_driver_moteur_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/simu_pi_driver_moteur_0_0_impl_1">
+    <Run Id="control_moteur_driver_moteur_perso_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="control_moteur_driver_moteur_perso_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="control_moteur_driver_moteur_perso_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/control_moteur_driver_moteur_perso_0_0_impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
         <Step Id="init_design"/>
@@ -756,7 +877,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="simu_pi_pi_BF_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="simu_pi_pi_BF_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="simu_pi_pi_BF_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/simu_pi_pi_BF_0_0_impl_1">
+    <Run Id="test_moteur_perso_pi_driver_moteur_perso_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="test_moteur_perso_pi_driver_moteur_perso_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="test_moteur_perso_pi_driver_moteur_perso_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_moteur_perso_pi_driver_moteur_perso_0_0_impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
         <Step Id="init_design"/>
@@ -773,7 +894,58 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="simu_pi_filtre_moteur_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="simu_pi_filtre_moteur_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="simu_pi_filtre_moteur_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/simu_pi_filtre_moteur_0_0_impl_1">
+    <Run Id="control_moteur_vio_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="control_moteur_vio_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="control_moteur_vio_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/control_moteur_vio_0_0_impl_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="test_moteur_perso_pi_signal_gene_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="test_moteur_perso_pi_signal_gene_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="test_moteur_perso_pi_signal_gene_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_moteur_perso_pi_signal_gene_0_0_impl_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="test_pwm_driver_vio_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="test_pwm_driver_vio_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="test_pwm_driver_vio_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_pwm_driver_vio_0_0_impl_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="test_pwm_driver_driver_moteur_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z010clg400-1" ConstrsSet="test_pwm_driver_driver_moteur_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="test_pwm_driver_driver_moteur_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/test_pwm_driver_driver_moteur_0_0_impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
         <Step Id="init_design"/>

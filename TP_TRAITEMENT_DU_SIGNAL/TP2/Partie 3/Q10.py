@@ -27,4 +27,5 @@ plt.show() #affichage
 
 #Modulation de l'autocorrélation temporelle => glissement sinus sur sinus, avec effet de bord due au mode "valid"
 #Autocorrélation statistique => Hormis effet de bord due au calcul numérique, sinusoïde idéal 
-# => Moyennage des échantillons de même indice de chaque réalisation.
+#Attention cela est utilisable car le signal est ergodique
+

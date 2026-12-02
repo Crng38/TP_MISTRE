@@ -1,8 +1,8 @@
 --Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
---Date        : Thu Oct 22 11:55:39 2026
---Host        : Ordi-Matt running 64-bit major release  (build 9200)
+--Date        : Wed Nov  4 11:17:40 2026
+--Host        : PC_de_Thomas running 64-bit major release  (build 9200)
 --Command     : generate_target Machine_etat_BF_wrapper.bd
 --Design      : Machine_etat_BF_wrapper
 --Purpose     : IP block netlist
@@ -17,7 +17,7 @@ entity Machine_etat_BF_wrapper is
     A_gauche : in STD_LOGIC;
     B_droit : in STD_LOGIC;
     B_gauche : in STD_LOGIC;
-    DIR_D : out STD_LOGIC;
+    DIR_D : out STD_LOGIC_VECTOR ( 0 to 0 );
     DIR_G : out STD_LOGIC;
     PWM_D : out STD_LOGIC;
     PWM_G : out STD_LOGIC;
@@ -30,7 +30,7 @@ end Machine_etat_BF_wrapper;
 architecture STRUCTURE of Machine_etat_BF_wrapper is
   component Machine_etat_BF is
   port (
-    DIR_D : out STD_LOGIC;
+    DIR_D : out STD_LOGIC_VECTOR ( 0 to 0 );
     DIR_G : out STD_LOGIC;
     PWM_D : out STD_LOGIC;
     PWM_G : out STD_LOGIC;
@@ -50,7 +50,7 @@ Machine_etat_BF_i: component Machine_etat_BF
       A_gauche => A_gauche,
       B_droit => B_droit,
       B_gauche => B_gauche,
-      DIR_D => DIR_D,
+      DIR_D(0) => DIR_D(0),
       DIR_G => DIR_G,
       PWM_D => PWM_D,
       PWM_G => PWM_G,

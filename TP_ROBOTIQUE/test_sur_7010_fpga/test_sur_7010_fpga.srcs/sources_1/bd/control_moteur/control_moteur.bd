@@ -1,89 +1,47 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x1398624FF30F9EBB",
+      "boundary_crc": "0x896DA0E691AADEC3",
       "device": "xc7z010clg400-1",
       "gen_directory": "../../../../test_sur_7010_fpga.gen/sources_1/bd/control_moteur",
       "name": "control_moteur",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2020.2",
-      "validated": "true"
+      "tool_version": "2020.2"
     },
     "design_tree": {
       "clk_wiz_0": "",
       "vio_0": "",
       "util_vector_logic_0": "",
-      "driver_moteur_0": "",
-      "decodeur_0": "",
       "ila_0": "",
-      "signal_gene_0": ""
+      "signal_gene_0": "",
+      "driver_moteur_perso_0": "",
+      "decodeur_0": ""
     },
     "ports": {
-      "GPIO_HEADER_V17": {
+      "GPIO_HEADER_U17": {
         "direction": "I"
       },
-      "GPIO_HEADER_Y18": {
+      "GPIO_HEADER_V18": {
         "direction": "I"
       },
       "BP_K2": {
         "type": "rst",
-        "direction": "I",
-        "parameters": {
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "POLARITY": {
-            "value": "ACTIVE_LOW",
-            "value_src": "default"
-          }
-        }
+        "direction": "I"
       },
       "CLK_50M": {
         "type": "clk",
         "direction": "I",
         "parameters": {
-          "CLK_DOMAIN": {
-            "value": "control_moteur_clk_in1_0",
-            "value_src": "default"
-          },
           "FREQ_HZ": {
             "value": "50000000"
-          },
-          "FREQ_TOLERANCE_HZ": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "PHASE": {
-            "value": "0.000",
-            "value_src": "default"
           }
         }
       },
       "GPIO_HEADER_U15": {
         "direction": "O"
       },
-      "GPIO_HEADER_V15": {
-        "direction": "O"
-      },
       "GPIO_HEADER_W15": {
-        "direction": "O"
-      },
-      "GPIO_HEADER_P15": {
-        "direction": "O"
-      },
-      "GPIO_HEADER_V18": {
-        "direction": "O"
-      },
-      "GPIO_HEADER_U17": {
-        "direction": "O"
-      },
-      "GPIO_HEADER_W18": {
         "direction": "O"
       }
     },
@@ -181,108 +139,6 @@
           },
           "C_SIZE": {
             "value": "0"
-          }
-        }
-      },
-      "driver_moteur_0": {
-        "vlnv": "xilinx.com:module_ref:driver_moteur:1.0",
-        "xci_name": "control_moteur_driver_moteur_0_0",
-        "xci_path": "ip\\control_moteur_driver_moteur_0_0\\control_moteur_driver_moteur_0_0.xci",
-        "inst_hier_path": "driver_moteur_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "driver_moteur",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "reset": {
-            "type": "rst",
-            "direction": "I",
-            "parameters": {
-              "POLARITY": {
-                "value": "ACTIVE_HIGH",
-                "value_src": "ip_prop"
-              }
-            }
-          },
-          "clk_125": {
-            "direction": "I",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "ip_prop"
-              },
-              "PHASE": {
-                "value": "0.0",
-                "value_src": "ip_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "/clk_wiz_0_clk_out1",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "pwm": {
-            "direction": "O"
-          },
-          "dir": {
-            "direction": "O"
-          },
-          "duty": {
-            "direction": "I",
-            "left": "15",
-            "right": "0"
-          }
-        }
-      },
-      "decodeur_0": {
-        "vlnv": "xilinx.com:module_ref:decodeur:1.0",
-        "xci_name": "control_moteur_decodeur_0_0",
-        "xci_path": "ip\\control_moteur_decodeur_0_0\\control_moteur_decodeur_0_0.xci",
-        "inst_hier_path": "decodeur_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "decodeur",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "encodeur_in_a": {
-            "direction": "I"
-          },
-          "encodeur_in_b": {
-            "direction": "I"
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I",
-            "parameters": {
-              "POLARITY": {
-                "value": "ACTIVE_HIGH",
-                "value_src": "ip_prop"
-              }
-            }
-          },
-          "vitesse": {
-            "direction": "O",
-            "left": "15",
-            "right": "0"
-          },
-          "clk_125MHz": {
-            "direction": "I",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "ip_prop"
-              },
-              "PHASE": {
-                "value": "0.0",
-                "value_src": "ip_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "/clk_wiz_0_clk_out1",
-                "value_src": "default_prop"
-              }
-            }
           }
         }
       },
@@ -430,6 +286,9 @@
           "C_PROBE3_MU_CNT": {
             "value": "2"
           },
+          "C_PROBE3_WIDTH": {
+            "value": "1"
+          },
           "C_PROBE40_MU_CNT": {
             "value": "2"
           },
@@ -444,6 +303,9 @@
           },
           "C_PROBE4_MU_CNT": {
             "value": "2"
+          },
+          "C_PROBE4_WIDTH": {
+            "value": "1"
           },
           "C_PROBE5_MU_CNT": {
             "value": "2"
@@ -520,19 +382,99 @@
             "direction": "O"
           }
         }
+      },
+      "driver_moteur_perso_0": {
+        "vlnv": "xilinx.com:module_ref:driver_moteur_perso:1.0",
+        "xci_name": "control_moteur_driver_moteur_perso_0_0",
+        "xci_path": "ip\\control_moteur_driver_moteur_perso_0_0\\control_moteur_driver_moteur_perso_0_0.xci",
+        "inst_hier_path": "driver_moteur_perso_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "driver_moteur_perso",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "reset": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "clk_125": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "pwm": {
+            "direction": "O"
+          },
+          "dir": {
+            "direction": "O"
+          },
+          "duty": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      },
+      "decodeur_0": {
+        "vlnv": "xilinx.com:module_ref:decodeur:1.0",
+        "xci_name": "control_moteur_decodeur_0_0",
+        "xci_path": "ip\\control_moteur_decodeur_0_0\\control_moteur_decodeur_0_0.xci",
+        "inst_hier_path": "decodeur_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "decodeur",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "encodeur_in_a": {
+            "direction": "I"
+          },
+          "encodeur_in_b": {
+            "direction": "I"
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "vitesse": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "clk_125MHz": {
+            "direction": "I"
+          }
+        }
       }
     },
     "nets": {
       "encodeur_in_a_0_1": {
         "ports": [
-          "GPIO_HEADER_V17",
           "GPIO_HEADER_U17",
           "decodeur_0/encodeur_in_a"
         ]
       },
       "encodeur_in_b_0_1": {
         "ports": [
-          "GPIO_HEADER_Y18",
           "GPIO_HEADER_V18",
           "decodeur_0/encodeur_in_b"
         ]
@@ -540,9 +482,9 @@
       "reset_0_1": {
         "ports": [
           "util_vector_logic_0/Res",
-          "driver_moteur_0/reset",
-          "decodeur_0/reset",
-          "signal_gene_0/rst"
+          "signal_gene_0/rst",
+          "driver_moteur_perso_0/reset",
+          "decodeur_0/reset"
         ]
       },
       "clk_in1_0_1": {
@@ -551,36 +493,28 @@
           "clk_wiz_0/clk_in1"
         ]
       },
-      "driver_moteur_0_pwm": {
-        "ports": [
-          "driver_moteur_0/pwm",
-          "GPIO_HEADER_U15",
-          "GPIO_HEADER_P15"
-        ]
-      },
       "driver_moteur_0_dir": {
         "ports": [
-          "driver_moteur_0/dir",
-          "GPIO_HEADER_V15",
-          "vio_0/probe_in1",
-          "GPIO_HEADER_W15"
+          "driver_moteur_perso_0/dir",
+          "GPIO_HEADER_W15",
+          "vio_0/probe_in1"
         ]
       },
       "clk_wiz_0_clk_out1": {
         "ports": [
           "clk_wiz_0/clk_out1",
           "vio_0/clk",
-          "driver_moteur_0/clk_125",
-          "decodeur_0/clk_125MHz",
           "ila_0/clk",
-          "signal_gene_0/clk"
+          "signal_gene_0/clk",
+          "driver_moteur_perso_0/clk_125",
+          "decodeur_0/clk_125MHz"
         ]
       },
       "vio_0_probe_out0": {
         "ports": [
           "vio_0/probe_out0",
-          "driver_moteur_0/duty",
-          "ila_0/probe1"
+          "ila_0/probe1",
+          "driver_moteur_perso_0/duty"
         ]
       },
       "decodeur_0_vitesse": {
@@ -599,8 +533,13 @@
       "signal_gene_0_clk_out": {
         "ports": [
           "signal_gene_0/clk_out",
-          "ila_0/probe0",
-          "GPIO_HEADER_W18"
+          "ila_0/probe0"
+        ]
+      },
+      "driver_moteur_perso_0_pwm": {
+        "ports": [
+          "driver_moteur_perso_0/pwm",
+          "GPIO_HEADER_U15"
         ]
       }
     }

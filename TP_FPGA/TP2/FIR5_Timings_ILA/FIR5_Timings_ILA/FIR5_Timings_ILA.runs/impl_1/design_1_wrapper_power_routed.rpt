@@ -1,8 +1,8 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date             : Tue Aug  4 13:46:50 2026
-| Host             : DESKTOP-9P149NQ running 64-bit major release  (build 9200)
+| Date             : Fri Nov 27 15:08:37 2026
+| Host             : PC_de_Thomas running 64-bit major release  (build 9200)
 | Command          : report_power -file design_1_wrapper_power_routed.rpt -pb design_1_wrapper_power_summary_routed.pb -rpx design_1_wrapper_power_routed.rpx
 | Design           : design_1_wrapper
 | Device           : xc7z020clg400-1
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.309        |
+| Total On-Chip Power (W)  | 0.330        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.200        |
+| Dynamic (W)              | 0.221        |
 | Device Static (W)        | 0.109        |
 | Effective TJA (C/W)      | 11.5         |
-| Max Ambient (C)          | 81.4         |
-| Junction Temperature (C) | 28.6         |
+| Max Ambient (C)          | 81.2         |
+| Junction Temperature (C) | 28.8         |
 | Confidence Level         | Medium       |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,22 +52,22 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.022 |        6 |       --- |             --- |
-| Slice Logic              |     0.004 |     3925 |       --- |             --- |
-|   LUT as Logic           |     0.003 |     1127 |     53200 |            2.12 |
-|   Register               |    <0.001 |     2055 |    106400 |            1.93 |
-|   LUT as Shift Register  |    <0.001 |      113 |     17400 |            0.65 |
-|   CARRY4                 |    <0.001 |       47 |     13300 |            0.35 |
+| Clocks                   |     0.023 |        6 |       --- |             --- |
+| Slice Logic              |     0.007 |     4230 |       --- |             --- |
+|   LUT as Logic           |     0.005 |     1185 |     53200 |            2.23 |
+|   LUT as Shift Register  |    <0.001 |      130 |     17400 |            0.75 |
+|   Register               |    <0.001 |     2241 |    106400 |            2.11 |
+|   CARRY4                 |    <0.001 |       50 |     13300 |            0.38 |
 |   LUT as Distributed RAM |    <0.001 |       24 |     17400 |            0.14 |
-|   F7/F8 Muxes            |    <0.001 |        2 |     53200 |           <0.01 |
-|   Others                 |     0.000 |      239 |       --- |             --- |
-| Signals                  |     0.005 |     3116 |       --- |             --- |
-| Block RAM                |     0.004 |        2 |       140 |            1.43 |
+|   F7/F8 Muxes            |    <0.001 |        9 |     53200 |            0.02 |
+|   Others                 |     0.000 |      254 |       --- |             --- |
+| Signals                  |     0.010 |     3354 |       --- |             --- |
+| Block RAM                |     0.005 |      2.5 |       140 |            1.79 |
 | PLL                      |     0.110 |        1 |         4 |           25.00 |
-| DSPs                     |     0.003 |        5 |       220 |            2.27 |
-| I/O                      |     0.053 |       18 |       125 |           14.40 |
+| DSPs                     |     0.007 |        5 |       220 |            2.27 |
+| I/O                      |     0.058 |       18 |       125 |           14.40 |
 | Static Power             |     0.109 |          |           |                 |
-| Total                    |     0.309 |          |           |                 |
+| Total                    |     0.330 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -77,9 +77,9 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.056 |       0.048 |      0.008 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.072 |       0.064 |      0.008 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.068 |       0.057 |      0.011 |       NA    | Unspecified | NA         |
-| Vcco33    |       3.300 |     0.016 |       0.015 |      0.001 |       NA    | Unspecified | NA         |
+| Vcco33    |       3.300 |     0.018 |       0.017 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -156,19 +156,21 @@ Table of Contents
 +--------------------------+-----------+
 | Name                     | Power (W) |
 +--------------------------+-----------+
-| design_1_wrapper         |     0.200 |
+| design_1_wrapper         |     0.221 |
 |   dbg_hub                |     0.006 |
 |     inst                 |     0.006 |
 |       BSCANID.u_xsdbm_id |     0.006 |
-|   design_1_i             |     0.141 |
-|     FIR5_Add_0           |     0.003 |
-|       U0                 |     0.003 |
-|     FIR5_Mult_0          |     0.004 |
-|       U0                 |     0.004 |
+|   design_1_i             |     0.156 |
+|     FIR5_Add_0           |     0.005 |
+|       U0                 |     0.005 |
+|     FIR5_Mult_0          |     0.010 |
+|       U0                 |     0.010 |
 |     clk_wiz_0            |     0.111 |
 |       inst               |     0.111 |
-|     system_ila_0         |     0.023 |
-|       U0                 |     0.023 |
+|     signals_gen_0        |     0.003 |
+|       U0                 |     0.003 |
+|     system_ila_0         |     0.027 |
+|       U0                 |     0.027 |
 +--------------------------+-----------+
 
 

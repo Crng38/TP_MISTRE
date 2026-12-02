@@ -14,10 +14,10 @@
       "module_RS232_0": "",
       "transmissionDonnee_0": "",
       "xlconstant_0": "",
-      "decodeur_0": "",
       "signal_gene_0": "",
       "generateur_frequence_0": "",
-      "DecodBin_ASCII_0": ""
+      "DecodBin_ASCII_0": "",
+      "decodeur_0": ""
     },
     "ports": {
       "debutTransmission_0": {
@@ -113,37 +113,6 @@
         "xci_path": "ip\\test_mesure_vitesse_2_xlconstant_0_0\\test_mesure_vitesse_2_xlconstant_0_0.xci",
         "inst_hier_path": "xlconstant_0"
       },
-      "decodeur_0": {
-        "vlnv": "xilinx.com:module_ref:decodeur:1.0",
-        "xci_name": "test_mesure_vitesse_2_decodeur_0_0",
-        "xci_path": "ip\\test_mesure_vitesse_2_decodeur_0_0\\test_mesure_vitesse_2_decodeur_0_0.xci",
-        "inst_hier_path": "decodeur_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "decodeur",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "encodeur_in_a": {
-            "direction": "I"
-          },
-          "encodeur_in_b": {
-            "direction": "I"
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "vitesse": {
-            "direction": "O",
-            "left": "15",
-            "right": "0"
-          },
-          "clk_125MHz": {
-            "direction": "I"
-          }
-        }
-      },
       "signal_gene_0": {
         "vlnv": "xilinx.com:module_ref:signal_gene:1.0",
         "xci_name": "test_mesure_vitesse_2_signal_gene_0_0",
@@ -220,6 +189,37 @@
             "right": "0"
           }
         }
+      },
+      "decodeur_0": {
+        "vlnv": "xilinx.com:module_ref:decodeur:1.0",
+        "xci_name": "test_mesure_vitesse_2_decodeur_0_0",
+        "xci_path": "ip\\test_mesure_vitesse_2_decodeur_0_0\\test_mesure_vitesse_2_decodeur_0_0.xci",
+        "inst_hier_path": "decodeur_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "decodeur",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "encodeur_in_a": {
+            "direction": "I"
+          },
+          "encodeur_in_b": {
+            "direction": "I"
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "vitesse": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "clk_125MHz": {
+            "direction": "I"
+          }
+        }
       }
     },
     "nets": {
@@ -287,15 +287,15 @@
       "Net1": {
         "ports": [
           "vio_0/clk",
-          "decodeur_0/clk_125MHz",
-          "generateur_frequence_0/clk_in"
+          "generateur_frequence_0/clk_in",
+          "decodeur_0/clk_125MHz"
         ]
       },
       "rst_0_1": {
         "ports": [
           "rst_0",
-          "decodeur_0/reset",
-          "signal_gene_0/rst"
+          "signal_gene_0/rst",
+          "decodeur_0/reset"
         ]
       },
       "Net2": {

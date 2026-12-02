@@ -10,18 +10,18 @@ sigma_e = Data['sigma_e'] #Récupération valeur signal sigma_e
 print(sigma_e) #Affichage
 
 longueur_fenetre = 1000 #Longueur fenêtre
-
-FxH_He_sans_fenetre = scipy.fft.fft(xH_He, n = longueur_fenetre)/longueur_fenetre #Calcul TF xH_He sur 1000 pts, normalisé par la longueur de
+print("Nb point dans He: {}".format(len(xH_He))) #Affichage
+FxH_He_sans_fenetre = scipy.fft.fft(xH_He, n = longueur_fenetre)/len(xH_He) #Calcul TF xH_He sur 1000 pts, normalisé par la longueur de
 fenetre_hann_xH_He = scipy.signal.windows.hann(len(xH_He)) #Generation de la fenetre de hann de longeur xH_He
-FxH_He_fenetre_hann = scipy.fft.fft(xH_He*fenetre_hann_xH_He, n = longueur_fenetre)/longueur_fenetre #Calcul TF xH_He 1000 pts, avec fenetre hann
+FxH_He_fenetre_hann = scipy.fft.fft(xH_He*fenetre_hann_xH_He, n = longueur_fenetre)/np.sum(fenetre_hann_xH_He) #Calcul TF xH_He 1000 pts, avec fenetre hann
 fenetre_gaussienne_xH_He = scipy.signal.windows.gaussian(len(xH_He), std = 4) #Generation de la fenetre de gaussienne, sigma = 4
-FxH_He_fenetre_gaussienne = scipy.fft.fft(xH_He*fenetre_gaussienne_xH_He, n = longueur_fenetre)/longueur_fenetre #Calcul TF xH_He avec fenetre hann
-
-FxH_Hg_sans_fenetre = scipy.fft.fft(xH_Hg, n = longueur_fenetre)/longueur_fenetre #Calcul TF xH_He sur 1000 pts, normalisé par la longueur de
+FxH_He_fenetre_gaussienne = scipy.fft.fft(xH_He*fenetre_gaussienne_xH_He, n = longueur_fenetre)/np.sum(fenetre_gaussienne_xH_He) #Calcul TF xH_He avec fenetre hann
+print("Nb point dans Hg: {}".format(len(xH_Hg))) #Affichage
+FxH_Hg_sans_fenetre = scipy.fft.fft(xH_Hg, n = longueur_fenetre)/len(xH_Hg) #Calcul TF xH_He sur 1000 pts, normalisé par la longueur de
 fenetre_hann_xH_Hg = scipy.signal.windows.hann(len(xH_Hg)) #Generation de la fenetre de hann de longeur xH_He
-FxH_Hg_fenetre_hann = scipy.fft.fft(xH_Hg*fenetre_hann_xH_Hg, n = longueur_fenetre)/longueur_fenetre #Calcul TF xH_He 1000 pts, avec fenetre hann
+FxH_Hg_fenetre_hann = scipy.fft.fft(xH_Hg*fenetre_hann_xH_Hg, n = longueur_fenetre)/np.sum(fenetre_hann_xH_Hg) #Calcul TF xH_He 1000 pts, avec fenetre hann
 fenetre_gaussienne_xH_Hg = scipy.signal.windows.gaussian(len(xH_Hg), std = 4) #Generation de la fenetre de gaussienne, sigma = 4
-FxH_Hg_fenetre_gaussienne = scipy.fft.fft(xH_Hg*fenetre_gaussienne_xH_Hg, n = longueur_fenetre)/longueur_fenetre #Calcul TF xH_He avec fenetre hann
+FxH_Hg_fenetre_gaussienne = scipy.fft.fft(xH_Hg*fenetre_gaussienne_xH_Hg, n = longueur_fenetre)/np.sum(fenetre_gaussienne_xH_Hg) #Calcul TF xH_He avec fenetre hann
 
 fig, axs = plt.subplots(4, 2) #Objet affichage, 4 lignes, 3 colonnes
 
@@ -62,10 +62,10 @@ Donc équiliobre a choisir entre: distinguer 2 pics proches en dehors du bruit, 
 """
 
 print("Xe:")
-print("Lambda 1 : {}, lambda 2 : {}, A1 : {}, A2 : {}".format(102.0/sigma_e, 122.0/sigma_e, 2*0.054, 2*0.057))
+print("Lambda 1 : {}, lambda 2 : {}, A1 : {}, A2 : {}".format(102.0/1000.0*1.0/sigma_e, 122.0/1000*1.0/sigma_e, 2*0.92, 2*0.95))
 
 print("Xh:")
-print("Lambda 1 : {}, lambda 2 : {}, A1 : {}, A2 : {}".format(76.0/sigma_e, 118.0/sigma_e, 2*0.004, 2*0.03))
+print("Lambda 1 : {}, lambda 2 : {}, A1 : {}, A2 : {}".format(76.0/1000.0*1.0/sigma_e, 118.0/1000.0*1.0/sigma_e, 2*0.13, 2*1.007))
 
 
 

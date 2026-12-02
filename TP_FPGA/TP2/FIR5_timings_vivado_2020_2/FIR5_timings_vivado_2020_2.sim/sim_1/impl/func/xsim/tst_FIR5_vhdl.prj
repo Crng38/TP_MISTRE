@@ -1,0 +1,8 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"tst_FIR5_func_impl.vhd" \
+"../../../../../FIR5_timings_vivado_2020_2.srcs/sources_1/imports/FIR5_Timing/FIR5.vhd" \
+"../../../../../FIR5_timings_vivado_2020_2.srcs/sources_1/imports/FIR5_Timing/tst_FIR5.vhd" \
+
+# Do not sort compile order
+nosort

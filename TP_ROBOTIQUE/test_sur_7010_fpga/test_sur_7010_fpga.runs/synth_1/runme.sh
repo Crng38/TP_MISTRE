@@ -40,4 +40,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log simu_pi_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source simu_pi_wrapper.tcl
+EAStep vivado -log test_pwm_driver_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source test_pwm_driver_wrapper.tcl

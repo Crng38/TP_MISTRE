@@ -25,7 +25,8 @@ axs[1].set_xlabel('k') #Titre axe x
 plt.show() #Affichage
 
 #Q9
-#Identique le résultat donne bien un cosinus idéal. 
+#Identique le résultat donne bien un cosinus idéal, plus de soucis de division par 2
+
 #Surement due au fait que l'échantillonage est idéal
 
 

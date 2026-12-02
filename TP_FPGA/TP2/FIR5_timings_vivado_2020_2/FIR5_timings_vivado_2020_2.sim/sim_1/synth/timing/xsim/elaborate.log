@@ -13,6 +13,7 @@ Time Resolution for simulation is 1ps
 Compiling package std.standard
 Compiling package std.textio
 Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
 Compiling package vl.vl_types
 Compiling module xil_defaultlib.glbl
 Compiling module simprims_ver.GND
@@ -31,6 +32,6 @@ Compiling module simprims_ver.LUT3
 Compiling module simprims_ver.LUT6
 Compiling module simprims_ver.OBUF
 Compiling module simprims_ver.CARRY4
-Compiling module xil_defaultlib.FIR5
+Compiling module xil_defaultlib.FIR5_sans_bascule
 Compiling architecture testbench of entity xil_defaultlib.tst_fir5
 Built simulation snapshot tst_FIR5_time_synth

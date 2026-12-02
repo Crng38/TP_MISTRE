@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x4AA3E133EF4FDE86",
+      "boundary_crc": "0x4AA3E133457B524F",
       "device": "xc7z020clg400-1",
       "gen_directory": "../../../../X1_Robot.gen/sources_1/bd/test_pi",
       "name": "test_pi",
@@ -12,9 +12,9 @@
     "design_tree": {
       "vio_0": "",
       "util_vector_logic_0": "",
-      "pi_BF_0": "",
       "decodeur_0": "",
-      "driver_moteur_0": ""
+      "driver_moteur_0": "",
+      "pi_BF_0": ""
     },
     "ports": {
       "clk_125Mhz": {
@@ -72,52 +72,6 @@
           }
         }
       },
-      "pi_BF_0": {
-        "vlnv": "xilinx.com:module_ref:pi_BF:1.0",
-        "xci_name": "test_pi_pi_BF_0_0",
-        "xci_path": "ip\\test_pi_pi_BF_0_0\\test_pi_pi_BF_0_0.xci",
-        "inst_hier_path": "pi_BF_0",
-        "parameters": {
-          "a": {
-            "value": "1"
-          },
-          "b": {
-            "value": "0"
-          }
-        },
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "pi_BF",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          },
-          "clk_125": {
-            "direction": "I"
-          },
-          "target": {
-            "direction": "I",
-            "left": "15",
-            "right": "0"
-          },
-          "enable": {
-            "direction": "I"
-          },
-          "feedback": {
-            "direction": "I",
-            "left": "15",
-            "right": "0"
-          },
-          "y_out": {
-            "direction": "O",
-            "left": "15",
-            "right": "0"
-          }
-        }
-      },
       "decodeur_0": {
         "vlnv": "xilinx.com:module_ref:decodeur:1.0",
         "xci_name": "test_pi_decodeur_0_0",
@@ -145,7 +99,21 @@
             "right": "0"
           },
           "clk_125MHz": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "default_prop"
+              },
+              "PHASE": {
+                "value": "0.000",
+                "value_src": "default_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "test_pi_clk_125Mhz",
+                "value_src": "default_prop"
+              }
+            }
           }
         }
       },
@@ -165,16 +133,86 @@
             "direction": "I"
           },
           "clk_125": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "default_prop"
+              },
+              "PHASE": {
+                "value": "0.000",
+                "value_src": "default_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "test_pi_clk_125Mhz",
+                "value_src": "default_prop"
+              }
+            }
           },
           "pwm": {
             "direction": "O"
           },
           "dir": {
-            "direction": "O"
+            "direction": "O",
+            "parameters": {
+              "PortType": {
+                "value": "undef",
+                "value_src": "ip_prop"
+              },
+              "PortType.PROP_SRC": {
+                "value": "false",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "duty": {
             "direction": "I",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      },
+      "pi_BF_0": {
+        "vlnv": "xilinx.com:module_ref:pi_BF:1.0",
+        "xci_name": "test_pi_pi_BF_0_0",
+        "xci_path": "ip\\test_pi_pi_BF_0_0\\test_pi_pi_BF_0_0.xci",
+        "inst_hier_path": "pi_BF_0",
+        "parameters": {
+          "a": {
+            "value": "40"
+          },
+          "b": {
+            "value": "-40"
+          },
+          "post_shift": {
+            "value": "1"
+          }
+        },
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "pi_BF",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk_125": {
+            "direction": "I"
+          },
+          "target": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "feedback": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "y_out": {
+            "direction": "O",
             "left": "15",
             "right": "0"
           }
@@ -186,23 +224,22 @@
         "ports": [
           "clk_125Mhz",
           "vio_0/clk",
-          "pi_BF_0/clk_125",
           "decodeur_0/clk_125MHz",
-          "driver_moteur_0/clk_125"
+          "driver_moteur_0/clk_125",
+          "pi_BF_0/clk_125"
         ]
       },
       "reset_0_1": {
         "ports": [
           "reset",
-          "pi_BF_0/reset",
           "decodeur_0/reset",
-          "driver_moteur_0/reset"
+          "driver_moteur_0/reset",
+          "pi_BF_0/reset"
         ]
       },
       "vio_0_probe_out1": {
         "ports": [
-          "vio_0/probe_out1",
-          "pi_BF_0/enable"
+          "vio_0/probe_out1"
         ]
       },
       "vio_0_probe_out0": {

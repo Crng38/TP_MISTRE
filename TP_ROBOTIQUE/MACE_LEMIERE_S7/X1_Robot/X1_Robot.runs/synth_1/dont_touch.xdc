@@ -9,8 +9,8 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi || 
 # IP: bd/test_pi/ip/test_pi_vio_0_0/test_pi_vio_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_vio_0_0 || ORIG_REF_NAME==test_pi_vio_0_0} -quiet] -quiet
 
-# IP: bd/test_pi/ip/test_pi_pi_BF_0_0/test_pi_pi_BF_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_pi_BF_0_0 || ORIG_REF_NAME==test_pi_pi_BF_0_0} -quiet] -quiet
+# IP: bd/test_pi/ip/test_pi_util_vector_logic_0_0/test_pi_util_vector_logic_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_util_vector_logic_0_0 || ORIG_REF_NAME==test_pi_util_vector_logic_0_0} -quiet] -quiet
 
 # IP: bd/test_pi/ip/test_pi_decodeur_0_0/test_pi_decodeur_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_decodeur_0_0 || ORIG_REF_NAME==test_pi_decodeur_0_0} -quiet] -quiet
@@ -18,7 +18,7 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_dec
 # IP: bd/test_pi/ip/test_pi_driver_moteur_0_0/test_pi_driver_moteur_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_driver_moteur_0_0 || ORIG_REF_NAME==test_pi_driver_moteur_0_0} -quiet] -quiet
 
-# IP: bd/test_pi/ip/test_pi_util_vector_logic_0_0/test_pi_util_vector_logic_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_util_vector_logic_0_0 || ORIG_REF_NAME==test_pi_util_vector_logic_0_0} -quiet] -quiet
+# IP: bd/test_pi/ip/test_pi_pi_BF_0_0/test_pi_pi_BF_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==test_pi_pi_BF_0_0 || ORIG_REF_NAME==test_pi_pi_BF_0_0} -quiet] -quiet
 
 # XDC: c:/Users/Thomas/Desktop/TP_MISTRE/TP_ROBOTIQUE/MACE_LEMIERE_S7/X1_Robot/X1_Robot.gen/sources_1/bd/test_pi/test_pi_ooc.xdc

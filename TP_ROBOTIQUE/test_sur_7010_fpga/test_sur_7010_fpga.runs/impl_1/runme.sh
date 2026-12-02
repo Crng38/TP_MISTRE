@@ -41,7 +41,7 @@ EAStep()
 }
 
 # pre-commands:
-/bin/touch .init_design.begin.rst
-EAStep vivado -log simu_pi_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source simu_pi_wrapper.tcl -notrace
+/bin/touch .write_bitstream.begin.rst
+EAStep vivado -log test_pwm_driver_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source test_pwm_driver_wrapper.tcl -notrace
 
 

@@ -58,7 +58,8 @@ ENTITY design_1_system_ila_0_1 IS
     clk : IN STD_LOGIC;
     probe0 : IN STD_LOGIC_VECTOR(15 DOWNTO 0);
     probe1 : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
-    probe2 : IN STD_LOGIC_VECTOR(15 DOWNTO 0)
+    probe2 : IN STD_LOGIC_VECTOR(15 DOWNTO 0);
+    probe3 : IN STD_LOGIC_VECTOR(15 DOWNTO 0)
   );
 END design_1_system_ila_0_1;
 
@@ -70,7 +71,8 @@ ARCHITECTURE design_1_system_ila_0_1_arch OF design_1_system_ila_0_1 IS
       clk : IN STD_LOGIC;
       probe0 : IN STD_LOGIC_VECTOR(15 DOWNTO 0);
       probe1 : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
-      probe2 : IN STD_LOGIC_VECTOR(15 DOWNTO 0)
+      probe2 : IN STD_LOGIC_VECTOR(15 DOWNTO 0);
+      probe3 : IN STD_LOGIC_VECTOR(15 DOWNTO 0)
     );
   END COMPONENT bd_36cd;
   ATTRIBUTE X_INTERFACE_INFO : STRING;
@@ -83,6 +85,7 @@ BEGIN
       clk => clk,
       probe0 => probe0,
       probe1 => probe1,
-      probe2 => probe2
+      probe2 => probe2,
+      probe3 => probe3
     );
 END design_1_system_ila_0_1_arch;

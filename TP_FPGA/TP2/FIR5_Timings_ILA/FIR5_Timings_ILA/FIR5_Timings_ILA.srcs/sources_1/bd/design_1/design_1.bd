@@ -11,12 +11,12 @@
       "validated": "true"
     },
     "design_tree": {
-      "FIR5_Mult_0": "",
-      "signals_gen_0": "",
-      "FIR5_Add_0": "",
       "clk_wiz_0": "",
       "system_ila_0": "",
-      "xlconstant_0": ""
+      "xlconstant_0": "",
+      "signals_gen_0": "",
+      "FIR5_Mult_0": "",
+      "FIR5_Add_0": ""
     },
     "ports": {
       "clk": {
@@ -24,7 +24,7 @@
         "direction": "I",
         "parameters": {
           "CLK_DOMAIN": {
-            "value": "design_1_clk_0",
+            "value": "design_1_clk",
             "value_src": "default"
           },
           "FREQ_HZ": {
@@ -54,163 +54,6 @@
       }
     },
     "components": {
-      "FIR5_Mult_0": {
-        "vlnv": "xilinx.com:module_ref:FIR5_Mult:1.0",
-        "xci_name": "design_1_FIR5_Mult_0_0",
-        "xci_path": "ip\\design_1_FIR5_Mult_0_0\\design_1_FIR5_Mult_0_0.xci",
-        "inst_hier_path": "FIR5_Mult_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "FIR5_Mult",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "user_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "design_1_clk_0",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "x": {
-            "direction": "I",
-            "left": "15",
-            "right": "0"
-          },
-          "M0": {
-            "direction": "O",
-            "left": "31",
-            "right": "0"
-          },
-          "M1": {
-            "direction": "O",
-            "left": "31",
-            "right": "0"
-          },
-          "M2": {
-            "direction": "O",
-            "left": "31",
-            "right": "0"
-          },
-          "M3": {
-            "direction": "O",
-            "left": "31",
-            "right": "0"
-          },
-          "M4": {
-            "direction": "O",
-            "left": "31",
-            "right": "0"
-          }
-        }
-      },
-      "signals_gen_0": {
-        "vlnv": "xilinx.com:module_ref:signals_gen:1.0",
-        "xci_name": "design_1_signals_gen_0_0",
-        "xci_path": "ip\\design_1_signals_gen_0_0\\design_1_signals_gen_0_0.xci",
-        "inst_hier_path": "signals_gen_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "signals_gen",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "wave": {
-            "direction": "O",
-            "left": "15",
-            "right": "0"
-          },
-          "wave_select": {
-            "direction": "I"
-          },
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_RESET": {
-                "value": "reset",
-                "value_src": "constant"
-              },
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "user_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "design_1_clk_0",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "reset": {
-            "type": "rst",
-            "direction": "I"
-          }
-        }
-      },
-      "FIR5_Add_0": {
-        "vlnv": "xilinx.com:module_ref:FIR5_Add:1.0",
-        "xci_name": "design_1_FIR5_Add_0_0",
-        "xci_path": "ip\\design_1_FIR5_Add_0_0\\design_1_FIR5_Add_0_0.xci",
-        "inst_hier_path": "FIR5_Add_0",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "FIR5_Add",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "user_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "design_1_clk_0",
-                "value_src": "default_prop"
-              }
-            }
-          },
-          "M0": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "M1": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "M2": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "M3": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "M4": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "y": {
-            "direction": "O",
-            "left": "15",
-            "right": "0"
-          }
-        }
-      },
       "clk_wiz_0": {
         "vlnv": "xilinx.com:ip:clk_wiz:6.0",
         "xci_name": "design_1_clk_wiz_0_0",
@@ -304,7 +147,7 @@
             "value": "NATIVE"
           },
           "C_NUM_OF_PROBES": {
-            "value": "3"
+            "value": "4"
           },
           "C_PROBE0_TYPE": {
             "value": "1"
@@ -314,6 +157,9 @@
           },
           "C_PROBE2_TYPE": {
             "value": "0"
+          },
+          "C_PROBE_WIDTH_PROPAGATION": {
+            "value": "AUTO"
           }
         }
       },
@@ -321,7 +167,174 @@
         "vlnv": "xilinx.com:ip:xlconstant:1.1",
         "xci_name": "design_1_xlconstant_0_0",
         "xci_path": "ip\\design_1_xlconstant_0_0\\design_1_xlconstant_0_0.xci",
-        "inst_hier_path": "xlconstant_0"
+        "inst_hier_path": "xlconstant_0",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          }
+        }
+      },
+      "signals_gen_0": {
+        "vlnv": "xilinx.com:module_ref:signals_gen:1.0",
+        "xci_name": "design_1_signals_gen_0_0",
+        "xci_path": "ip\\design_1_signals_gen_0_0\\design_1_signals_gen_0_0.xci",
+        "inst_hier_path": "signals_gen_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "signals_gen",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "wave": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "wave_select": {
+            "direction": "I"
+          },
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          }
+        }
+      },
+      "FIR5_Mult_0": {
+        "vlnv": "xilinx.com:module_ref:FIR5_Mult:1.0",
+        "xci_name": "design_1_FIR5_Mult_0_0",
+        "xci_path": "ip\\design_1_FIR5_Mult_0_0\\design_1_FIR5_Mult_0_0.xci",
+        "inst_hier_path": "FIR5_Mult_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "FIR5_Mult",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "x": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "M0": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "M1": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "M2": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "M3": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "M4": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "x4_out": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      },
+      "FIR5_Add_0": {
+        "vlnv": "xilinx.com:module_ref:FIR5_Add:1.0",
+        "xci_name": "design_1_FIR5_Add_0_0",
+        "xci_path": "ip\\design_1_FIR5_Add_0_0\\design_1_FIR5_Add_0_0.xci",
+        "inst_hier_path": "FIR5_Add_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "FIR5_Add",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "M0": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "M1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "M2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "M3": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "M4": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "y": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          }
+        }
       }
     },
     "nets": {
@@ -352,8 +365,8 @@
       "FIR5_Mult_0_M4": {
         "ports": [
           "FIR5_Mult_0/M4",
-          "FIR5_Add_0/M4",
-          "system_ila_0/probe1"
+          "system_ila_0/probe1",
+          "FIR5_Add_0/M4"
         ],
         "hdl_attributes": {
           "DEBUG": {
@@ -367,8 +380,8 @@
       "signals_gen_0_wave": {
         "ports": [
           "signals_gen_0/wave",
-          "FIR5_Mult_0/x",
-          "system_ila_0/probe2"
+          "system_ila_0/probe2",
+          "FIR5_Mult_0/x"
         ],
         "hdl_attributes": {
           "DEBUG": {
@@ -403,10 +416,10 @@
       "clk_0_1": {
         "ports": [
           "clk",
+          "clk_wiz_0/clk_in1",
           "signals_gen_0/clk",
           "FIR5_Mult_0/clk",
-          "FIR5_Add_0/clk",
-          "clk_wiz_0/clk_in1"
+          "FIR5_Add_0/clk"
         ]
       },
       "clk_wiz_0_clk_out1": {
@@ -419,6 +432,12 @@
         "ports": [
           "xlconstant_0/dout",
           "signals_gen_0/reset"
+        ]
+      },
+      "FIR5_Mult_0_x4_out": {
+        "ports": [
+          "FIR5_Mult_0/x4_out",
+          "system_ila_0/probe3"
         ]
       }
     }

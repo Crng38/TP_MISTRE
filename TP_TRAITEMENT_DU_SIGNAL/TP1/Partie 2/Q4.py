@@ -13,7 +13,9 @@ plt.xlabel('Index') #Titre axe x
 plt.ylabel('Densité proba phi') #Titre axe y
 plt.show() #Affichage du graphique
 
+print("Valeur max de phi : {}".format(phi.max())) #Affichage valeur max de phi
+print("Valeur min de phi : {}".format(phi.min())) #Affichage valeur min de phi
 print("Valeur moyenne de phi : {}".format(phi.mean())) #Affichage valeur moyenne phi
 print("Valeur variance de phi : {}".format(phi.var())) #Affichage variance de phi
 
-print("Si loi uniforme : moyenne = {}, variance = {}".format((phi.max() + phi.min())/2, (phi.max() - phi.min())**2/12)) #Affichage valeur moyenne et variance si loi uniforme
+print("Si loi uniforme : max = {}, min = {}, moyenne = {}, variance = {}".format(2*np.pi, 0, (2*np.pi + 0)/2, (2*np.pi - 0)**2/12)) #Affichage valeur moyenne et variance si loi uniforme
