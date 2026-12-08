@@ -1,5 +1,5 @@
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_timings_vivado_2020_2/FIR5_timings_vivado_2020_2.sim/sim_1/impl/timing/xsim/tst_FIR5_time_impl.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module FIR5_sans_bascule
+INFO: [VRFC 10-311] analyzing module FIR5
 INFO: [VRFC 10-311] analyzing module dsp_mult16
 INFO: [VRFC 10-311] analyzing module dsp_mult16_HD10
 INFO: [VRFC 10-311] analyzing module dsp_mult16_HD15

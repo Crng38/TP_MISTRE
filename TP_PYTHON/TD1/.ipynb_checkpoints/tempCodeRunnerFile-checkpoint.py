@@ -1,0 +1,1 @@
+lambda e: self.game.move(-1, 0) or self.draw())

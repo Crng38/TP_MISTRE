@@ -25,7 +25,7 @@ eval( EAInclude(ISEJScriptLib) );
 // pre-commands:
 ISETouchFile( "init_design", "begin" );
 ISEStep( "vivado",
-         "-log FIR5_sans_bascule.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source FIR5_sans_bascule.tcl -notrace" );
+         "-log FIR5.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source FIR5.tcl -notrace" );
 
 
 

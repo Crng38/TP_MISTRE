@@ -32,7 +32,7 @@ architecture A of FIR5_avec_bascule is
 	signal x1,x2,x3,x4 : std_logic_vector (15 DOWNTO 0);	-- input samples registers X-1...
 		-- x0 is not registered since it will be changed by the ADC entity only on the rising edge of clock_48k
 	signal M0,M1,M2,M3,M4 : std_logic_vector (31 DOWNTO 0);	-- outputs of multipliers
-	signal M0_int,M1_int,M2_int,M3_int,M4_int : std_logic_vector (31 DOWNTO 0);	-- outputs of multipliers
+	signal M0_int,M1_int,M2_int,M3_int,M4_int : std_logic_vector (31 DOWNTO 0) := (others => '0');	-- outputs of multipliers
 	signal SUM : std_logic_vector (31 DOWNTO 0);		-- result of the sum
 --	signal clock50MHz : std_logic := '0';
 --	signal stateOut : integer range 0 to 7;

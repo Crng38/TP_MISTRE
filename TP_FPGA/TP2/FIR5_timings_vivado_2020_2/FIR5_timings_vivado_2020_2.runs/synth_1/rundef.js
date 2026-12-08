@@ -23,7 +23,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 ISEStep( "vivado",
-         "-log FIR5_sans_bascule.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIR5_sans_bascule.tcl" );
+         "-log FIR5.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIR5.tcl" );
 
 
 

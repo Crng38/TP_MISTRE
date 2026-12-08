@@ -1,0 +1,353 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Aug  4 13:05:45 2026
+# Process ID: 34168
+# Current directory: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent35848 C:\Users\Thomas\Desktop\TP_MISTRE\TP_FPGA\TP2\FIR5_Timings_ILA\FIR5_Timings_ILA\FIR5_Timings_ILA.xpr
+# Log file: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/vivado.log
+# Journal file: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/vincent/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-3704-DESKTOP-VJKAB20/PrjAr/_X_' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+update_compile_order -fileset sources_1
+launch_runs impl_1 -jobs 28
+[Tue Aug  4 13:06:07 2026] Launched synth_1...
+Run output will be captured here: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/synth_1/runme.log
+[Tue Aug  4 13:06:07 2026] Launched impl_1...
+Run output will be captured here: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/impl_1/runme.log
+close [ open C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/new/wx.vhd w ]
+add_files C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/new/wx.vhd
+update_compile_order -fileset sources_1
+create_bd_design "design_1"
+Wrote  : <C:\Users\Thomas\Desktop\TP_MISTRE\TP_FPGA\TP2\FIR5_Timings_ILA\FIR5_Timings_ILA\FIR5_Timings_ILA.srcs\sources_1\bd\design_1\design_1.bd> 
+create_bd_design: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1113.059 ; gain = 12.816
+update_compile_order -fileset sources_1
+create_bd_cell -type module -reference FIR5_Mult FIR5_Mult_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+create_bd_cell -type module -reference signals_gen signals_gen_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'reset' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'clk': Added interface parameter 'ASSOCIATED_RESET' with value 'reset'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+create_bd_cell -type module -reference FIR5_Add FIR5_Add_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+set_property location {3.5 849 -286} [get_bd_cells FIR5_Add_0]
+set_property location {0.5 6 -238} [get_bd_cells signals_gen_0]
+set_property location {0.5 -212 -191} [get_bd_cells signals_gen_0]
+set_property location {1.5 497 -282} [get_bd_cells FIR5_Mult_0]
+set_property location {1.5 90 -276} [get_bd_cells signals_gen_0]
+set_property location {2 488 -274} [get_bd_cells FIR5_Mult_0]
+set_property location {2 515 -254} [get_bd_cells FIR5_Mult_0]
+set_property location {2 489 -376} [get_bd_cells FIR5_Mult_0]
+set_property location {2 547 -271} [get_bd_cells FIR5_Mult_0]
+set_property location {2 509 -264} [get_bd_cells FIR5_Mult_0]
+set_property location {2 506 -279} [get_bd_cells FIR5_Mult_0]
+startgroup
+connect_bd_net [get_bd_pins FIR5_Add_0/M4] [get_bd_pins FIR5_Add_0/M3]
+endgroup
+delete_bd_objs [get_bd_nets Net]
+set_property location {2 515 -269} [get_bd_cells FIR5_Mult_0]
+set_property location {2 508 -284} [get_bd_cells FIR5_Mult_0]
+set_property location {2 597 -263} [get_bd_cells FIR5_Mult_0]
+set_property location {3 833 -284} [get_bd_cells FIR5_Add_0]
+set_property location {2 517 -310} [get_bd_cells FIR5_Mult_0]
+set_property location {2 509 -312} [get_bd_cells FIR5_Mult_0]
+set_property location {2 596 -249} [get_bd_cells FIR5_Mult_0]
+set_property location {2.5 600 -247} [get_bd_cells FIR5_Mult_0]
+set_property location {2 613 -245} [get_bd_cells FIR5_Mult_0]
+set_property location {2 600 -250} [get_bd_cells FIR5_Mult_0]
+set_property location {2 600 -260} [get_bd_cells FIR5_Mult_0]
+set_property location {2 600 -270} [get_bd_cells FIR5_Mult_0]
+set_property location {2 600 -280} [get_bd_cells FIR5_Mult_0]
+set_property location {2 600 -270} [get_bd_cells FIR5_Mult_0]
+connect_bd_net [get_bd_pins FIR5_Mult_0/M0] [get_bd_pins FIR5_Add_0/M0]
+set_property location {1.5 554 -249} [get_bd_cells FIR5_Mult_0]
+set_property location {1.5 430 -249} [get_bd_cells FIR5_Mult_0]
+set_property location {1.5 422 -249} [get_bd_cells FIR5_Mult_0]
+set_property location {2 420 -260} [get_bd_cells FIR5_Mult_0]
+set_property location {2 420 -270} [get_bd_cells FIR5_Mult_0]
+connect_bd_net [get_bd_pins FIR5_Add_0/M1] [get_bd_pins FIR5_Mult_0/M1]
+connect_bd_net [get_bd_pins FIR5_Mult_0/M2] [get_bd_pins FIR5_Add_0/M2]
+connect_bd_net [get_bd_pins FIR5_Add_0/M3] [get_bd_pins FIR5_Mult_0/M3]
+connect_bd_net [get_bd_pins FIR5_Mult_0/M4] [get_bd_pins FIR5_Add_0/M4]
+set_property location {1 76 -277} [get_bd_cells signals_gen_0]
+set_property location {1 90 -270} [get_bd_cells signals_gen_0]
+set_property location {1 90 -260} [get_bd_cells signals_gen_0]
+connect_bd_net [get_bd_pins FIR5_Mult_0/x] [get_bd_pins signals_gen_0/wave]
+connect_bd_net [get_bd_pins signals_gen_0/clk] [get_bd_pins FIR5_Mult_0/clk]
+connect_bd_net [get_bd_pins signals_gen_0/clk] [get_bd_pins FIR5_Add_0/clk]
+delete_bd_objs [get_bd_nets Net]
+connect_bd_net [get_bd_pins FIR5_Add_0/clk] [get_bd_pins FIR5_Mult_0/clk]
+delete_bd_objs [get_bd_nets Net]
+connect_bd_net [get_bd_pins FIR5_Add_0/clk] [get_bd_pins FIR5_Mult_0/clk]
+connect_bd_net [get_bd_pins FIR5_Add_0/clk] [get_bd_pins signals_gen_0/clk]
+startgroup
+make_bd_pins_external  [get_bd_pins signals_gen_0/wave_select]
+endgroup
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:clkrst -config { Clk {New Clocking Wizard} Freq {100} Ref_Clk0 {} Ref_Clk1 {} Ref_Clk2 {}}  [get_bd_pins FIR5_Add_0/clk]
+INFO: [BD 5-455] Automation on '/FIR5_Mult_0/clk' will not be run, since it is obsolete due to previously run automations
+INFO: [BD 5-455] Automation on '/signals_gen_0/clk' will not be run, since it is obsolete due to previously run automations
+endgroup
+disconnect_bd_net /Net [get_bd_pins signals_gen_0/clk]
+startgroup
+make_bd_pins_external  [get_bd_pins FIR5_Add_0/y]
+endgroup
+delete_bd_objs [get_bd_nets Net]
+set_property location {1 91 -419} [get_bd_cells clk_wiz]
+set_property location {0.5 -139 -416} [get_bd_cells clk_wiz]
+connect_bd_net [get_bd_pins clk_wiz/clk_out1] [get_bd_pins FIR5_Add_0/clk]
+connect_bd_net [get_bd_pins clk_wiz/clk_out1] [get_bd_pins FIR5_Mult_0/clk]
+connect_bd_net [get_bd_pins signals_gen_0/clk] [get_bd_pins clk_wiz/clk_out1]
+set_property location {1 -105 -150} [get_bd_cells clk_wiz]
+startgroup
+make_bd_pins_external  [get_bd_pins clk_wiz/clk_in1]
+endgroup
+connect_bd_net [get_bd_pins signals_gen_0/reset] [get_bd_pins clk_wiz/reset]
+delete_bd_objs [get_bd_nets clk_in1_0_1] [get_bd_nets Net] [get_bd_cells clk_wiz]
+delete_bd_objs [get_bd_nets wave_select_0_1] [get_bd_ports wave_select_0]
+delete_bd_objs [get_bd_ports clk_in1_0]
+delete_bd_objs [get_bd_nets FIR5_Add_0_y] [get_bd_ports y_0]
+set_property target_constrs_file C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/constrs_1/imports/Zybo/Zybo-Z7-Master.xdc [current_fileset -constrset]
+delete_bd_objs [get_bd_nets clk_wiz_clk_out1]
+startgroup
+make_bd_pins_external  [get_bd_pins signals_gen_0/clk]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins signals_gen_0/wave_select]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins signals_gen_0/reset]
+endgroup
+connect_bd_net [get_bd_ports clk_0] [get_bd_pins FIR5_Mult_0/clk]
+connect_bd_net [get_bd_ports clk_0] [get_bd_pins FIR5_Add_0/clk]
+undo
+INFO: [Common 17-17] undo 'connect_bd_net [get_bd_ports clk_0] [get_bd_pins FIR5_Add_0/clk]'
+connect_bd_net [get_bd_ports clk_0] [get_bd_pins FIR5_Add_0/clk]
+startgroup
+make_bd_pins_external  [get_bd_pins FIR5_Add_0/y]
+endgroup
+set_property name wave_select [get_bd_ports wave_select_0]
+set_property name clk [get_bd_ports clk_0]
+set_property name reset [get_bd_ports reset_0]
+set_property name y [get_bd_ports y_0]
+set_property CONFIG.FREQ_HZ 125000000 [get_bd_ports clk]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:clk_wiz:6.0 clk_wiz_0
+endgroup
+set_property location {1 129 -9} [get_bd_cells clk_wiz_0]
+connect_bd_net [get_bd_ports reset] [get_bd_pins clk_wiz_0/reset]
+connect_bd_net [get_bd_ports clk] [get_bd_pins clk_wiz_0/clk_in1]
+startgroup
+set_property -dict [list CONFIG.PRIM_IN_FREQ.VALUE_SRC USER] [get_bd_cells clk_wiz_0]
+set_property -dict [list CONFIG.PRIMITIVE {PLL} CONFIG.ENABLE_CLOCK_MONITOR {false} CONFIG.PRIM_SOURCE {Global_buffer} CONFIG.PRIM_IN_FREQ {125} CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {250} CONFIG.USE_LOCKED {false} CONFIG.USE_RESET {false} CONFIG.PRIMITIVE {PLL} CONFIG.CLKIN1_JITTER_PS {80.0} CONFIG.CLKOUT1_DRIVES {BUFG} CONFIG.CLKOUT2_DRIVES {BUFG} CONFIG.CLKOUT3_DRIVES {BUFG} CONFIG.CLKOUT4_DRIVES {BUFG} CONFIG.CLKOUT5_DRIVES {BUFG} CONFIG.CLKOUT6_DRIVES {BUFG} CONFIG.CLKOUT7_DRIVES {BUFG} CONFIG.MMCM_DIVCLK_DIVIDE {1} CONFIG.MMCM_BANDWIDTH {OPTIMIZED} CONFIG.MMCM_CLKFBOUT_MULT_F {8} CONFIG.MMCM_CLKIN1_PERIOD {8.000} CONFIG.MMCM_CLKIN2_PERIOD {10.0} CONFIG.MMCM_COMPENSATION {ZHOLD} CONFIG.MMCM_CLKOUT0_DIVIDE_F {4} CONFIG.PLL_CLKIN_PERIOD {8.000} CONFIG.CLKOUT1_JITTER {104.759} CONFIG.CLKOUT1_PHASE_ERROR {96.948}] [get_bd_cells clk_wiz_0]
+WARNING: [BD 41-1684] Pin /clk_wiz_0/reset is now disabled. All connections to this pin have been removed. 
+endgroup
+set_property HDL_ATTRIBUTE.DEBUG true [get_bd_nets {FIR5_Mult_0_M4 FIR5_Add_0_y signals_gen_0_wave }]
+true
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:debug -dict [list \
+                                                          [get_bd_nets FIR5_Add_0_y] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                          [get_bd_nets FIR5_Mult_0_M4] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                          [get_bd_nets signals_gen_0_wave] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                         ]
+Debug Automation : Instantiating new System ILA block '/system_ila_0' with mode NATIVE, 0 slot interface pins and 3 probe pins. Also setting parameters on this block, corresponding to newly enabled interface pins and probe pins as specified via Debug Automation.
+Debug Automation : Connecting source clock pin /clk to the following sink clock pins :
+/system_ila_0/clk
+Debug Automation : Connecting net /FIR5_Add_0_y, to System ILA probe pin /system_ila_0/probe0 for debug.
+Debug Automation : Connecting net /FIR5_Mult_0_M4, to System ILA probe pin /system_ila_0/probe1 for debug.
+Debug Automation : Connecting net /signals_gen_0_wave, to System ILA probe pin /system_ila_0/probe2 for debug.
+endgroup
+set_property location {4 861 -20} [get_bd_cells system_ila_0]
+delete_bd_objs [get_bd_nets clk_0_1]
+undo
+INFO: [Common 17-17] undo 'delete_bd_objs [get_bd_nets clk_0_1]'
+undo
+INFO: [Common 17-17] undo 'set_property location {4 861 -20} [get_bd_cells system_ila_0]'
+undo
+INFO: [Common 17-17] undo 'endgroup'
+INFO: [Common 17-17] undo 'apply_bd_automation -rule xilinx.com:bd_rule:debug -dict [list \
+                                                          [get_bd_nets FIR5_Add_0_y] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                          [get_bd_nets FIR5_Mult_0_M4] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                          [get_bd_nets signals_gen_0_wave] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                         ]'
+INFO: [Common 17-17] undo 'startgroup'
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:debug -dict [list \
+                                                          [get_bd_nets FIR5_Add_0_y] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                          [get_bd_nets FIR5_Mult_0_M4] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                          [get_bd_nets signals_gen_0_wave] {PROBE_TYPE "Data and Trigger" CLK_SRC "/clk" SYSTEM_ILA "Auto" } \
+                                                         ]
+Debug Automation : Instantiating new System ILA block '/system_ila_0' with mode NATIVE, 0 slot interface pins and 3 probe pins. Also setting parameters on this block, corresponding to newly enabled interface pins and probe pins as specified via Debug Automation.
+Debug Automation : Connecting source clock pin /clk to the following sink clock pins :
+/system_ila_0/clk
+Debug Automation : Connecting net /FIR5_Add_0_y, to System ILA probe pin /system_ila_0/probe0 for debug.
+Debug Automation : Connecting net /FIR5_Mult_0_M4, to System ILA probe pin /system_ila_0/probe1 for debug.
+Debug Automation : Connecting net /signals_gen_0_wave, to System ILA probe pin /system_ila_0/probe2 for debug.
+endgroup
+set_property location {4 896 -5} [get_bd_cells system_ila_0]
+disconnect_bd_net /clk_0_1 [get_bd_pins system_ila_0/clk]
+connect_bd_net [get_bd_pins system_ila_0/clk] [get_bd_pins clk_wiz_0/clk_out1]
+set_property location {1.5 300 -33} [get_bd_cells clk_wiz_0]
+delete_bd_objs [get_bd_nets reset_0_1]
+delete_bd_objs [get_bd_ports reset]
+set_property location {3 470 18} [get_bd_cells clk_wiz_0]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_0
+endgroup
+set_property location {2 206 -16} [get_bd_cells xlconstant_0]
+connect_bd_net [get_bd_pins signals_gen_0/reset] [get_bd_pins xlconstant_0/dout]
+set_property location {0.5 -29 -45} [get_bd_cells xlconstant_0]
+set_property location {0.5 -78 -147} [get_bd_cells xlconstant_0]
+startgroup
+set_property -dict [list CONFIG.C_PROBE0_TYPE {1}] [get_bd_cells system_ila_0]
+endgroup
+save_bd_design
+Wrote  : <C:\Users\Thomas\Desktop\TP_MISTRE\TP_FPGA\TP2\FIR5_Timings_ILA\FIR5_Timings_ILA\FIR5_Timings_ILA.srcs\sources_1\bd\design_1\design_1.bd> 
+Wrote  : <C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+make_wrapper -files [get_files C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/bd/design_1/design_1.bd] -top
+WARNING: [BD 41-1781] Updates have been made to one or more nets/interface connections marked for debug.
+Debug nets, which are already connected to any ILA IP core in the block-design, will be automatically available for debug in Hardware Manager.
+For unconnected Debug nets, please open synthesized design and use 'Set Up Debug' wizard to insert, modify or delete Debug Cores. 
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+Wrote  : <C:\Users\Thomas\Desktop\TP_MISTRE\TP_FPGA\TP2\FIR5_Timings_ILA\FIR5_Timings_ILA\FIR5_Timings_ILA.srcs\sources_1\bd\design_1\design_1.bd> 
+VHDL Output written to : C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/synth/design_1.vhd
+VHDL Output written to : C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/sim/design_1.vhd
+VHDL Output written to : C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+add_files -norecurse c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+open_bd_design {C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/bd/design_1/design_1.bd}
+update_compile_order -fileset sources_1
+open_bd_design {C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/bd/design_1/design_1.bd}
+set_property top design_1_wrapper [current_fileset]
+update_compile_order -fileset sources_1
+set_property name sw_wave [get_bd_ports wave_select]
+reset_run synth_1
+save_bd_design
+Wrote  : <C:\Users\Thomas\Desktop\TP_MISTRE\TP_FPGA\TP2\FIR5_Timings_ILA\FIR5_Timings_ILA\FIR5_Timings_ILA.srcs\sources_1\bd\design_1\design_1.bd> 
+launch_runs impl_1 -jobs 28
+WARNING: [BD 41-1781] Updates have been made to one or more nets/interface connections marked for debug.
+Debug nets, which are already connected to any ILA IP core in the block-design, will be automatically available for debug in Hardware Manager.
+For unconnected Debug nets, please open synthesized design and use 'Set Up Debug' wizard to insert, modify or delete Debug Cores. 
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+Wrote  : <C:\Users\Thomas\Desktop\TP_MISTRE\TP_FPGA\TP2\FIR5_Timings_ILA\FIR5_Timings_ILA\FIR5_Timings_ILA.srcs\sources_1\bd\design_1\design_1.bd> 
+VHDL Output written to : C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/synth/design_1.vhd
+VHDL Output written to : C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/sim/design_1.vhd
+VHDL Output written to : C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block FIR5_Mult_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block signals_gen_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block FIR5_Add_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+Exporting to file c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/bd_0/hw_handoff/design_1_system_ila_0_1.hwh
+Generated Block Design Tcl file c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/bd_0/hw_handoff/design_1_system_ila_0_1_bd.tcl
+Generated Hardware Definition File c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/bd_0/synth/design_1_system_ila_0_1.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block system_ila_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 .
+Exporting to file C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Block Design Tcl file C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/hw_handoff/design_1_bd.tcl
+Generated Hardware Definition File C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/synth/design_1.hwdef
+INFO: [IP_Flow 19-7066] Running IP cache check for IP design_1_clk_wiz_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP design_1_system_ila_0_1
+[Tue Aug  4 13:44:03 2026] Launched design_1_system_ila_0_1_synth_1, design_1_clk_wiz_0_0_synth_1, design_1_FIR5_Add_0_0_synth_1, design_1_FIR5_Mult_0_0_synth_1, design_1_signals_gen_0_0_synth_1, synth_1...
+Run output will be captured here:
+design_1_system_ila_0_1_synth_1: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/design_1_system_ila_0_1_synth_1/runme.log
+design_1_clk_wiz_0_0_synth_1: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/design_1_clk_wiz_0_0_synth_1/runme.log
+design_1_FIR5_Add_0_0_synth_1: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/design_1_FIR5_Add_0_0_synth_1/runme.log
+design_1_FIR5_Mult_0_0_synth_1: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/design_1_FIR5_Mult_0_0_synth_1/runme.log
+design_1_signals_gen_0_0_synth_1: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/design_1_signals_gen_0_0_synth_1/runme.log
+synth_1: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/synth_1/runme.log
+[Tue Aug  4 13:44:03 2026] Launched impl_1...
+Run output will be captured here: C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:04 ; elapsed = 00:00:12 . Memory (MB): peak = 2957.453 ; gain = 0.000
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2957.453 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 115 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.143 . Memory (MB): peak = 2957.453 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.144 . Memory (MB): peak = 2957.453 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2957.453 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 58 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 52 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 6 instances
+
+open_run: Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 3012.984 ; gain = 55.531
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7z020clg400-1
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_FIR5_Add_0_0/design_1_FIR5_Add_0_0.dcp' for cell 'design_1_i/FIR5_Add_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_FIR5_Mult_0_0/design_1_FIR5_Mult_0_0.dcp' for cell 'design_1_i/FIR5_Mult_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.dcp' for cell 'design_1_i/clk_wiz_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_signals_gen_0_0/design_1_signals_gen_0_0.dcp' for cell 'design_1_i/signals_gen_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/design_1_system_ila_0_1.dcp' for cell 'design_1_i/system_ila_0'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 3060.422 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 97 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: design_1_i/system_ila_0/U0/ila_lib UUID: e0698dbb-7e4f-5bce-a82c-fc5d3d48baa4 
+Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_board.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+Finished Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_board.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+Finished Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.xdc] for cell 'design_1_i/clk_wiz_0/inst'
+Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'design_1_i/system_ila_0/U0/ila_lib/U0'
+Finished Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'design_1_i/system_ila_0/U0/ila_lib/U0'
+Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc] for cell 'design_1_i/system_ila_0/U0/ila_lib/U0'
+Finished Parsing XDC File [c:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc] for cell 'design_1_i/system_ila_0/U0/ila_lib/U0'
+Parsing XDC File [C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/constrs_1/imports/Zybo/Zybo-Z7-Master.xdc]
+CRITICAL WARNING: [Common 17-170] Unknown option '-add-', please type 'create_clock -help' for usage info. [C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/constrs_1/imports/Zybo/Zybo-Z7-Master.xdc:11]
+Finished Parsing XDC File [C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/constrs_1/imports/Zybo/Zybo-Z7-Master.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3124.473 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 52 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 52 instances
+
+current_design impl_1
+current_design synth_1
+open_bd_design {C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/bd/design_1/design_1.bd}
+current_design impl_1
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_2
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+open_bd_design {C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/bd/design_1/design_1.bd}
+CRITICAL WARNING: [HDL 9-806] Syntax error near "-". [C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/new/FIR5_Add.vhd:30]
+CRITICAL WARNING: [HDL 9-806] Syntax error near "-". [C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/new/FIR5_Add.vhd:30]
+CRITICAL WARNING: [HDL 9-806] Syntax error near "-". [C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/new/FIR5_Add.vhd:30]
+close_project
+CRITICAL WARNING: [HDL 9-806] Syntax error near "-". [C:/Users/Thomas/Desktop/TP_MISTRE/TP_FPGA/TP2/FIR5_Timings_ILA/FIR5_Timings_ILA/FIR5_Timings_ILA.srcs/sources_1/new/FIR5_Add.vhd:30]
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Aug  4 14:48:19 2026...

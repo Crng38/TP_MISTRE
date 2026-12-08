@@ -1,6 +1,5 @@
 # compile vhdl design source files
 vhdl xil_defaultlib  \
-"../../../../../FIR5_timings_vivado_2020_2.srcs/sources_1/new/FIR5_avec_bascule.vhd" \
 "../../../../../FIR5_timings_vivado_2020_2.srcs/sources_1/imports/FIR5_Timing/tst_FIR5.vhd" \
 
 # Do not sort compile order

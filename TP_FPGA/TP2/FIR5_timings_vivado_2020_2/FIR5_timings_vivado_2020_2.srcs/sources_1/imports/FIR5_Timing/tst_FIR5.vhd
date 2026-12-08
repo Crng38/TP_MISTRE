@@ -19,29 +19,22 @@ architecture testbench of tst_FIR5 is
 signal clk : STD_LOGIC;
 signal x,y : STD_LOGIC_VECTOR (15 downto 0);
 
---component FIR5 is
---	port (   clk: in std_logic;			
---		x : in std_logic_vector(15 downto 0);
---		y : out std_logic_vector(15 downto 0)
---		);
---end component;
-component FIR5_avec_bascule is
---component FIR5 is
+component FIR5 is
 	port (   clk: in std_logic;			
 		x : in std_logic_vector(15 downto 0);
 		y : out std_logic_vector(15 downto 0)
 		);
 end component;
+
 --Du fichier test debounce
 -- test and status information
-type StateType is (Test, Completed, Fail); --Liste des états possible
+type StateType is (Test, Completed, Fail); --Liste des ?tats possible
 signal Test_State : StateType; -- this creates a convenient and readable signal to view on the
                                -- simulation, to know where in the testbench you are in the waveform
-signal error : STD_LOGIC := '0'; -- used to flag errors
+signal error : STD_LOGIC; -- used to flag errors
 
 begin
-    UUT:FIR5_avec_bascule port map(clk,x,y);
-    --UUT:FIR5 port map(clk,x,y);
+    UUT:FIR5 port map(clk,x,y);
 horloge: process 	-- horloge  a 25 ou 125MHz
   begin		
   	clk <= '0'; wait for 4 ns;
@@ -59,23 +52,14 @@ horloge: process 	-- horloge  a 25 ou 125MHz
 --    Test_State <= Test; --Etat initiale
 --    error <= '0'; --Etat initiale, erreur fausse
 --    wait for 140 ns; --Attente 140 ns
---    if (y /= STD_LOGIC_VECTOR(TO_SIGNED(-6885, 16))) then --Si y ne vaut pas la valeur prévues
---       error <= '1'; -- Signal errer mis à 1
---       Test_State <= Fail;
+--    if y /= STD_LOGIC_VECTOR(TO_SIGNED(-6885, 16)) then --Si y ne vaut pas la valeur pr?vues
 --       assert false report "Test stab @ 140ns failed" severity failure; -- this puts a message in the TCL window
+--       error <= '1'; -- Signal errer mis ? 1
+--       Test_State <= Fail;
 --    else --Sinon
---       assert false report "Test stab @ 140ns succès" severity note; -- this puts a message in the TCL window
+--       assert false report "Test stab @ 140ns succ?s" severity note; -- this puts a message in the TCL window
 --    end if; --Fin de if
 --    --Test de fin
---    wait for 6 ns; -- Pour stab
---    if (y /= STD_LOGIC_VECTOR(TO_SIGNED(-6885, 16))) then --Si y ne vaut pas la valeur prévues
---       error <= '1'; -- Signal errer mis à 1
---       Test_State <= Fail;
---       assert false report "Test stab @ 146ns failed" severity failure; -- this puts a message in the TCL window
---    else --Sinon
---       assert false report "Test stab @ 146ns succès" severity note; -- this puts a message in the TCL window
---    end if; --Fin de if
---    wait for 1 ps; --Stab
 --    if error = '1' then --Si erreur
 --        assert false report "Simulation ended, test failed" severity failure; --Message TCL
 --    else --SInon

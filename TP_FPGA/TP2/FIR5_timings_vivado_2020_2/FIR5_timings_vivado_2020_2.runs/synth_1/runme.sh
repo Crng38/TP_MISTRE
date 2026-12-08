@@ -40,4 +40,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log FIR5_sans_bascule.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIR5_sans_bascule.tcl
+EAStep vivado -log FIR5.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIR5.tcl
